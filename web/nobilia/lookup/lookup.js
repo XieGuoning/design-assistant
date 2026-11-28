@@ -1,4 +1,5 @@
 'use strict';
+const pageImage = num => globalThis.embeddedPages?.[num] || 'pages/'+num+'.webp';
 const byId = id => document.getElementById(id);
 const esc = text => String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[\s‐‑–-]+/g,'');
@@ -49,8 +50,8 @@ function renderMore(){
     const article=document.createElement('article');
     const priceCount=Math.max(...rows.map(r=>r[2].length));
     const cols=Array.from({length:priceCount},(_,i)=>priceCount===7?'价组 '+(i+1):priceCount===1?'点数':'原表第 '+(i+1)+' 列');
-    article.innerHTML='<div class="drawing" style="aspect-ratio:'+bw+'/'+bh+'"><img loading="lazy" alt="原册对应柜体图" src="pages/'+num+'.webp" style="width:'+w/bw*100+'%;transform:translate('+(-x/w*100)+'%,'+(-y/h*100)+'%)"></div><div><small>原册第 '+num+' 页 · 分片 '+file.match(/part(\d+)/)[1]+' 第 '+local+' 页</small><h2>'+esc(e.title)+'</h2><p>'+esc(e.config)+'</p><details><summary>英文原文</summary>'+esc(e.name+' '+e.desc)+'</details><p>手册价格点数（Points）</p><div class="scroll"><table><thead><tr>'+['型号 / 规格','订货号',...cols].map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([code,no,prices])=>'<tr>'+[code,no,...prices].map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p><button type="button">查看完整单页</button></p></div>';
-    article.querySelector('button').onclick=()=>{byId('caption').textContent='原册第 '+num+' 页 · '+file+' · PDF 第 '+local+' 页';byId('full').src='pages/'+num+'.webp';byId('viewer').showModal();};
+    article.innerHTML='<div class="drawing" style="aspect-ratio:'+bw+'/'+bh+'"><img loading="lazy" alt="原册对应柜体图" src="'+pageImage(num)+'" style="width:'+w/bw*100+'%;transform:translate('+(-x/w*100)+'%,'+(-y/h*100)+'%)"></div><div><small>原册第 '+num+' 页 · 分片 '+file.match(/part(\d+)/)[1]+' 第 '+local+' 页</small><h2>'+esc(e.title)+'</h2><p>'+esc(e.config)+'</p><details><summary>英文原文</summary>'+esc(e.name+' '+e.desc)+'</details><p>手册价格点数（Points）</p><div class="scroll"><table><thead><tr>'+['型号 / 规格','订货号',...cols].map(c=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([code,no,prices])=>'<tr>'+[code,no,...prices].map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p><button type="button">查看完整单页</button></p></div>';
+    article.querySelector('button').onclick=()=>{byId('caption').textContent='原册第 '+num+' 页 · '+file+' · PDF 第 '+local+' 页';byId('full').src=pageImage(num);byId('viewer').showModal();};
     if (/[a-z]{3}/i.test((e.title+' '+e.config).replace(/Maxi|Cargo|Ambia/gi,'')) && 'Translator' in globalThis) {
       const button=document.createElement('button');
       button.textContent='翻译完整英文说明';
