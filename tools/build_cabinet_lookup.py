@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Build the offline lookup from the 2027 cabinet price tables."""
 import json
 import re
