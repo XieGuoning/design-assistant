@@ -1,0 +1,96 @@
+Base units for handle-less kitchen                                               Abbreviation                             Points
+                                                                                                                                            Price groups
+LINE N / LINE ONE
+
+
+                                                                                                                           1 2 3 4 5 6 7
+
+
+
+
+                                                                                            Width in cm
+
+
+
+
+                                                                                                              Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                          Half-corner units
+For half-corner units, please note the following information:            Planning dimensions = floor space required + 15 mm distance to wall for protruding units.
+                                                                         The space requirement must be specified with the order.
+                                                                         Adjustments on site are not possible.
+                                                                         Bracket changes are not permitted.
+                             Corner base unit                            NUE              90-40            51098           541    563    599    655     672     689      —
+                             1 door,                                     NUE              90-45            51087           548    571    607    668     683     697      —
+                             1 shelf,
+                                                                         NUE              100-50           51096           580    601    643    708     729     750      —
+                             1 angle filler
+                             Carcase widths: 900 and 1000 mm             NUE              100-60           51082           591    609    655    730     750     770      —
+                             Required floor spaces (variable):
+                             635 (615 - 735) x ...  
+                             *90-40: ...1035 (1015 - 1135) mm  
+                             *90-45: ...1085 (1065 - 1185) mm  
+                             *100-50: ...1135 (1115 - 1235) mm  
+                             *100-60: ...1235 (1215 - 1335) mm  
+
+                             Planning dimensions (variable):
+                             650 (630 - 750) x ...  
+                             *90-40: ...1050 (1030 - 1150) mm  
+                             *90-45: ...1100 (1080 - 1200) mm  
+                             *100-50: ...1150 (1130 - 1250) mm  
+                             *100-60: ...1250 (1230 - 1350) mm
+
+                             Corner base unit                            NUEBD            90-40            51095           923 960 992          1.049   1.064   1.077    —
+                             1 door,                                     NUEBD            90-45            51086           931 967 1.003        1.061   1.075   1.090    —
+                             2 wooden carousel shelves with metal
+                                                                         NUEBD            100-50           51094           995 1.021 1.060      1.124   1.142   1.159    —
+                             railing,
+                             1 angle filler                              NUEBD            100-60           51088          1.008 1.034 1.083     1.150   1.167   1.186    —
+                             Carcase widths: 900 and 1000 mm
+                             Required floor spaces (variable):
+                             635 (615 - 735) x ...  
+                             *90-40: ...1035 (1015 - 1135) mm  
+                             *90-45: ...1085 (1065 - 1185) mm  
+                             *100-50: ...1135 (1115 - 1235) mm  
+                             *100-60: ...1235 (1215 - 1335) mm  
+
+                             Planning dimensions (variable):
+                             650 (630 - 750) x ...  
+                             *90-40: ...1050 (1030 - 1150) mm  
+                             *90-45: ...1100 (1080 - 1200) mm  
+                             *100-50: ...1150 (1130 - 1250) mm  
+                             *100-60: ...1250 (1230 - 1350) mm
+
+                             Corner unit with swivel pull-out            NUESA            90-45            53190          1.813 1.847 1.884 1.943 1.958 1.972            —
+                             1 door,                                     NUESA            100-50           53191          1.827 1.857 1.900 1.961 1.979 1.997            —
+                             2 wooden swivel tablars with metal
+                                                                         NUESA            100-60           53192          1.837 1.871 1.919 1.984 2.003 2.022            —
+                             railing,
+                             1 angle filler                                                                               Do not plan protruded designs directly adjacent.
+                             Carcase widths: 900 and 1000 mm
+                             Required floor spaces (variable):
+                             635 (615 - 735) x ...  
+                             *90-45: ...1085 (1065 - 1185) mm  
+                             *100-50: ...1135 (1115 - 1235) mm  
+                             *100-60: ...1235 (1215 - 1335) mm  
+
+                             Planning dimensions (variable):
+                             650 (630 - 750) x ...  
+                             *90-45: ...1100 (1080 - 1200) mm  
+                             *100-50: ...1150 (1130 - 1250) mm  
+                             *100-60: ...1250 (1230 - 1350) mm
+
+                             Surcharge for recessed fillers              MP-GS                             9300            26,2   26,2   26,2   26,2    26,2    26,2    26,2
+                             on fillers and half corner units,
+                             side panel made of carcase material,
+                             in carcase height incl. 2 plinth feet for
+                             on-site assembly,
+                             carcase depth: 561 mm
+
+
+
+
+Typen - EN                                     You will find an explanation of the symbols at the front of the chapter index                                                          M 8.19

@@ -1,0 +1,37 @@
+                       General information regarding LED lighting controls
+
+
+           ZigBee Emotion dimmer      • Multiple LSET-SMART36/60 can be linked via radio to form one lighting group
+                    Smart Switch      • LSET-SMART36/60 can be calibrated on the FB4K
+
+                                      • At least one LSET-SMART36/60(-FB) is required for each lighting group
+                                        • By default, the number of LSET-SMART36/60(-FB) is adapted to the required slots and the total output of the lights
+                                        • When dividing the lights into lighting groups, take into account the required number of LED starter and follow-up sets
+                                           for each lighting group (please account for the number of slots and the total output of the converters)
+                                      • Simple installation in Smart Home applications via ZigBee
+
+
+                               Hue    Hue is a smart light that can be controlled via Bluetooth using a remote control, app or voice commands.
+                   24 Volt lighting   If the Hue Bridge is added as a control centre, the light is even:
+                     with RGBTW           • controllable on the go
+                                          • controllable via a timer
+                                          • dynamic scenes can be entered and saved
+                                          • controllable via voice commands
+
+                                      RGB is the abbreviation used for the three colours Red, Green and Blue - mixing them creates an ambiance of colour.
+                                      TW = Tuneable White, colours from warm white 2200 Kelvin to cold white 6500 Kelvin
+
+
+           White & Color Ambiance     The lamps permit adjustment of the colour temperature and creation of a colour ambiance chosen from a full range of
+                                      16 million colours.
+
+
+                         Gradient     In addition to the option to control the colour temperature and make use of a range of 16 million colours, it is possible to
+                                      create a colour gradient along the length of the lamp, i.e. to mix multiple different colours within one lamp. The recom-
+                                      mended minimum length for the entire light is 60 cm.
+
+
+
+
+4
+Lighting

@@ -1,0 +1,90 @@
+Base units for handle-less kitchen                                        Abbreviation                        Points
+                                                                                                                                  Price groups
+LINE N / LINE ONE
+
+
+                                                                                                               1 2 3 4 5 6 7
+
+
+
+
+                                                                                    Width in cm
+
+
+
+
+                                                                                                  Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                         Base units
+                           Base unit                              NU                 30           50003        270    285     307      327      335      344    —
+                           1 door,                                NU                 40           50004        311    325     346      373      385      399    —
+                           1 shelf
+                                                                  NU                 45           50065        324    342     366      398      410      422    —
+                                                                  NU                 50           50010        351    364     381      424      439      452    —
+                                                                  NU                 60           50030        383    397     424      470      489      508    —
+                           Base unit                              NU                 80           51063        526    557     601      656      678      701    —
+                           2 doors,                               NU                 90           51076        574    597     640      711      735      759    —
+                           1 shelf
+                                                                  NU                100           51070        604    634     680      758      785      812    —
+                                                                  NU                120           51074        682    709     762      852      888      922    —
+                           End of run base unit Curve             NUAC               45           52030         —      —      5771     6392      —        —     —
+                           1 door,                                NUAC               60           52031         —      —      6621     6992      —        —     —
+                           1 shelf,                                                                                     1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+                           hinge side = enclosed front end
+                                                                                                              Please indicate LH or RH hinge!
+
+                           Pull-out unit                          NU2SA              30           52581        782     825 829 849              871      893    —
+                           2 drawers,                             NU2SA              40           52582        828     871 881 911              931      952    —
+                           1 pull-out
+                                                                  NU2SA              45           52583        850     894 911 939              960      980    —
+                                                                  NU2SA              50           52585        869     917 929 967              979      992    —
+                                                                  NU2SA              60           52586        914     965 986 1.028           1.045    1.064   —
+                                                                  NU2SA              80           52588       1.111   1.177 1.212 1.273        1.288    1.301   —
+                                                                  NU2SA              90           52589       1.175   1.237 1.269 1.361        1.375    1.389   —
+                                                                  NU2SA             100           52590       1.244   1.312 1.351 1.438        1.462    1.487   —
+                                                                  NU2SA             120           52592       1.375   1.444 1.486 1.592        1.621    1.648   —
+                           Pull-out unit                          LU2SA              30           52500        984    1.027 1.032 1.052        1.075    1.097   —
+                           1 drawer,                              LU2SA              40           52501       1.023   1.066 1.075 1.107        1.127    1.148   —
+                           1 drawer with opening support
+                                                                  LU2SA              45           52502       1.040   1.085 1.101 1.132        1.153    1.174   —
+                           mechanism,
+                           1 pull-out with opening support        LU2SA              50           52503       1.055   1.102 1.116 1.156        1.168    1.180   —
+                           mechanism                              LU2SA              60           52504       1.091   1.143 1.165 1.208        1.226    1.245   —
+                                                                  LU2SA              80           52505       1.272   1.338 1.376 1.439        1.453    1.468   —
+                                                                  LU2SA              90           52506       1.328   1.390 1.425 1.518        1.533    1.550   —
+                                                                  LU2SA             100           52507       1.389   1.457 1.499 1.586        1.612    1.640   —
+                                                                  LU2SA             120           52508       1.502   1.573 1.619 1.727        1.757    1.786   —
+                           End of run pull-out unit Curve         NU2SAAC            45           52027         —       — 1.2371 1.2732          —        —     —
+                           2 drawers,                             NU2SAAC            60           52028         —       — 1.3671 1.3872          —        —     —
+                           1 pull-out
+                                                                  NU2SAAC            90           52029         —       — 1.6791 1.7862          —        —     —
+                           hinge side = enclosed front end
+                                                                                                                        1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+
+                                                                                                              Please indicate LH or RH hinge!
+                           End of run pull-out unit Curve         LU2SAAC             45          52525        —       —      1.2121 1.2432      —        —     —
+                           1 drawer,                              LU2SAAC             60          52526        —       —      1.3141 1.3452      —        —     —
+                           1 drawer with opening support
+                                                                  LU2SAAC             90          52527        —       —      1.5861 1.6752      —        —     —
+                           mechanism,
+                           1 pull-out with opening support                                                              1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+                           mechanism,
+                           hinge side = enclosed front end                                                    Please indicate LH or RH hinge!
+
+                           Pull-out unit                          NU2A               30           52511        634     676     691     708      715      723    —
+                           2 pull-outs                            NU2A               40           52512        681     723     738     766      777      788    —
+                                                                  NU2A               45           52513        706     750     768     798      810      823    —
+                                                                  NU2A               50           52515        727     773     790     826      841      855    —
+                                                                  NU2A               60           52516        771     820     841     887      904      921    —
+                                                                  NU2A               80           52518        980    1.042   1.085   1.150    1.166    1.183   —
+                                                                  NU2A               90           52519       1.031   1.097   1.144   1.217    1.234    1.254   —
+                                                                  NU2A              100           52520       1.110   1.180   1.234   1.304    1.333    1.362   —
+                                                                  NU2A              120           52524       1.243   1.312   1.369   1.457    1.490    1.523   —
+
+
+
+
+Typen - EN                                  You will find an explanation of the symbols at the front of the chapter index                                                  M 8.15

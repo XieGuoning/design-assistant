@@ -1,0 +1,90 @@
+Wall units 576 mm high                                                    Abbreviation                             Points
+                                                                                                                                    Price groups
+for handle-less kitchen LINE N
+
+
+                                                                                                                    1 2 3 4 5 6 7
+
+
+
+
+                                                                                   Width in cm
+
+
+
+
+                                                                                                       Order-no.
+Side depth: 350 mm
+Carcase height: 576 mm
+
+                                                                Wall units, 576 mm high
+                         Wall unit                                NW               20            -58   65002        230    231    239    254 257 260           —
+                         1 door,                                  NW               25            -58   65625        236    243    255    269 273 276           —
+                         1 shelf
+                                                                  NW               30            -58   65003        241    254    270    286 291 295           —
+                                                                  NW               35            -58   65035        254    266    277    299 300 311           —
+                                                                  NW                40           -58   65004        261    274    290    311 319 328           —
+                                                                  NW                45           -58   65045        271    276    292    336 341 347           —
+                                                                  NW                50           -58   65005        273    291    306    337 344 361           —
+                                                                  NW                55           -58   65055        288    299    325    358 370 381           —
+                                                                  NW                60           -58   65006        302    307    344    379 383 401           —
+                         Wall unit                                NW2T             60            -58   65062        350    355    401    425 432 449           —
+                         2 doors,                                 NW               80            -58   65008        378    398    443    476 486 510           —
+                         1 shelf
+                                                                  NW               90            -58   65009        387    413    449    510 520 547           —
+                                                                  NW               100           -58   65010        411    438    474    535 543 579           —
+                                                                  NW               120           -58   65012        445    463    508    594 598 646           —
+                         Wall unit, folding / lifting door        NWFL             50            -58   65345        634    653    668    696 711 727           —
+                         1 folding/lifting door,                  NWFL             60            -58   65346        656    670    698    732 747 760           —
+                         2 original fronts,
+                                                                  NWFL             80            -58   65348        706    730    770    824 844 863           —
+                         1 shelf
+                                                                  NWFL             90            -58   65349        716    752    784    861 881 899           —
+                                                                  NWFL             100           -58   65350        767    802    850    930 949 966           —
+                                                                  NWFL             120           -58   65352        830    866    929   1.031 1.047 1.065      —
+
+                                                                                                                   0* mm with OBK-HF 83° / 90 mm with OBK-HF 104°
+                         Corner wall unit                         NWE             60-20          -58   65626        425    435    449    485     490   496     —
+                         1 door,                                  NWE             90-45          -58   65627        491    499    508    547     561   586     —
+                         1 angle filler,
+                         1 shelf                                                                                   The space requirement must be specified with the order.
+                         Carcase widths: 600, 882 mm                                                               Adjustments on site are not possible.
+                         Required floor space / Planning
+                         dimensions (variable):
+                         450 (390 - 500) x ...
+                         NWE60-20: ...650 (630 - 700) mm
+                         NWE90-45: ...900 (890 - 950) mm
+
+
+                                                                            Fillers
+                         Angle filler                             NWPE               45          -58   65477        266    276    283    288     299   303     —
+                         front material: 100 x 100 mm wide,
+                         2 shelves top and bottom,
+                         2 wall unit side panels:
+                         350 mm deep,
+                         space requirement: 450 x 450 mm
+
+                         as above, however variable               NWPEV              50          -58   65480        298    313    315    322     333   341     —
+                         front material: 40 to 150 mm wide,
+                         Required floor space / Planning
+                         dimensions: 390 - 500 mm
+
+                         Front filler                             NWPD               20          -58   65312        107    110    121    140     144   156     —
+                         front material,
+                         2 shelves top and bottom,                                                                 Possible to adapt on site to minimum size of 30 mm.
+                         1 wall unit side panel: 350 mm deep,
+                                                                                                                   Please indicate RH or LH hinge!
+                         width: 200 mm
+
+
+
+
+                         Surcharge for use as centre filler       MP-MP                                4743         31     31     31     31      31     31     31
+                         3 edges profiled on front fillers,
+                         1 cut edge,
+                         minimum width: 65 mm
+
+
+
+
+M 8.176                                   You will find an explanation of the symbols at the front of the chapter index                                                  Typen - EN

@@ -1,0 +1,90 @@
+Base units in XL height                                                     Abbreviation                             Points
+                                                                                                                                         Price groups
+for handle-less kitchen LINE N / LINE ONE
+
+
+                                                                                                                      1 2 3 4 5 6 7
+
+
+
+
+                                                                                      Width in cm
+
+
+
+
+                                                                                                         Order-no.
+Side depth: 561 mm
+Carcase height: 792 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                Base units in XL height
+                           XL Base unit                             NU                 30           -X   58003        306    310     333      349      359      370    —
+                           1 door,                                  NU                 40           -X   58004        334    350     377      407      420      433    —
+                           2 shelves
+                                                                    NU                 45           -X   56065        359    371     398      437      449      462    —
+                                                                    NU                 50           -X   58010        377    394     418      463      480      494    —
+                                                                    NU                 60           -X   58030        421    433     463      511      532      553    —
+                           XL Base unit                             NU                 80           -X   58063        573    603     651      714      739      764    —
+                           2 doors,                                 NU                 90           -X   58076        622    645     695      772      800      827    —
+                           2 shelves
+                                                                    NU                100           -X   58070        655    685     737      820      851      882    —
+                                                                    NU                120           -X   58074        738    768     825      926      964     1.002   —
+                           XL End of run base unit Curve            NUAC               45           -X   55501         —      —      6071     6742      —        —     —
+                           1 door,                                  NUAC               60           -X   55502         —      —      6981     7362      —        —     —
+                           2 shelves,                                                                                          1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+                           hinge side = enclosed front end
+                                                                                                                     Please indicate LH or RH hinge!
+
+                           XL Pull-out unit                         NU2SA              30           -X   56581        798     839 847 859              885      909    —
+                           2 drawers,                               NU2SA              40           -X   56582        839     882 895 930              953      974    —
+                           1 pull-out
+                                                                    NU2SA              45           -X   56583        866     911 928 959              981     1.003   —
+                                                                    NU2SA              50           -X   56585        892     939 953 996             1.007    1.020   —
+                                                                    NU2SA              60           -X   56586        934     986 1.010 1.056         1.077    1.098   —
+                                                                    NU2SA              80           -X   56588       1.141   1.209 1.251 1.317        1.334    1.349   —
+                                                                    NU2SA              90           -X   56589       1.206   1.269 1.311 1.409        1.425    1.443   —
+                                                                    NU2SA             100           -X   56590       1.275   1.347 1.391 1.485        1.513    1.539   —
+                                                                    NU2SA             120           -X   56592       1.412   1.480 1.530 1.646        1.678    1.711   —
+                           XL Pull-out unit                         LU2SA              30           -X   55600       1.001   1.041 1.050 1.063        1.088    1.113   —
+                           1 drawer,                                LU2SA              40           -X   55601       1.032   1.075 1.090 1.126        1.149    1.171   —
+                           1 drawer with opening support
+                                                                    LU2SA              45           -X   55602       1.056   1.100 1.118 1.151        1.174    1.196   —
+                           mechanism,
+                           1 pull-out with opening support          LU2SA              50           -X   55603       1.077   1.126 1.139 1.183        1.196    1.209   —
+                           mechanism                                LU2SA              60           -X   55604       1.112   1.163 1.189 1.238        1.258    1.279   —
+                                                                    LU2SA              80           -X   55605       1.301   1.371 1.414 1.483        1.501    1.516   —
+                                                                    LU2SA              90           -X   55606       1.359   1.422 1.467 1.566        1.586    1.602   —
+                                                                    LU2SA             100           -X   55607       1.420   1.493 1.540 1.634        1.666    1.692   —
+                                                                    LU2SA             120           -X   55608       1.540   1.609 1.663 1.780        1.818    1.848   —
+                           XL End of run pull-out unit Curve        NU2SAAC            45           -X   55503         —       — 1.3061 1.3292          —        —     —
+                           2 drawers,                               NU2SAAC            60           -X   55504         —       — 1.3891 1.4202          —        —     —
+                           1 pull-out,
+                                                                    NU2SAAC            90           -X   55505         —       — 1.7621 1.8442          —        —     —
+                           hinge side = enclosed front end
+                                                                                                                               1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+
+                                                                                                                     Please indicate LH or RH hinge!
+                           XL End of run pull-out unit Curve        LU2SAAC             45          -X   55645        —       —      1.2451 1.2932      —        —     —
+                           1 drawer,                                LU2SAAC             60          -X   55646        —       —      1.3001 1.3732      —        —     —
+                           1 drawer with opening support
+                                                                    LU2SAAC             90          -X   55647        —       —      1.6221 1.7212      —        —     —
+                           mechanism,
+                           1 pull-out with opening support                                                                     1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+                           mechanism,
+                           hinge side = enclosed front end                                                           Please indicate LH or RH hinge!
+
+                           XL Pull-out unit                         NU2A               30           -X   55511        651     692     705     715      729      740    —
+                           2 pull-outs                              NU2A               40           -X   55512        692     735     755     785      797      810    —
+                                                                    NU2A               45           -X   55513        718     763     785     818      832      848    —
+                                                                    NU2A               50           -X   55515        750     796     817     856      872      888    —
+                                                                    NU2A               60           -X   55516        793     841     867     918      937      957    —
+                                                                    NU2A               80           -X   55518       1.009   1.075   1.122   1.194    1.212    1.229   —
+                                                                    NU2A               90           -X   55519       1.069   1.132   1.185   1.266    1.287    1.306   —
+                                                                    NU2A              100           -X   55520       1.144   1.216   1.275   1.351    1.383    1.416   —
+                                                                    NU2A              120           -X   55524       1.279   1.347   1.412   1.513    1.549    1.584   —
+
+
+
+
+Typen - EN                                    You will find an explanation of the symbols at the front of the chapter index                                                       M 8.35

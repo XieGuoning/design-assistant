@@ -1,0 +1,37 @@
+                            Planning Instructions
+               Diagonal units
+
+
+ HDIAD(F)25*   Tall unit, diagonal
+               • Can be planned as left-hand or right-hand unit.
+               • The end side is the short side = carcase depth 382 mm (planning dimension: 379 mm).
+               • The planning side is the long side = carcase depth 550 mm (planning dimension: 561 mm).
+               • Installation dimensions = 250 mm
+               • If this unit is planned as a protruding solution, it must be pulled forward by 182 mm.
+               • Planning adjacent pilasters is only possible in the program Sylt 706 with a pilaster depth 401.5 mm.
+               • In the Cascada 684 and Nordic 497 program, cottage style open shelf end units or pilasters may not be planned
+                 as the adjacent unit.
+               • If an upright at end of run with a thickness of 10 mm is planned, no cornice can be planned.
+               • For plans with an upright at end of run in a thickness of 10 and 16 mm, no cover shelf as a cornice shelf KBW16/25)*
+                 can be planned.
+               • Delivery incl. plinth feet.
+
+
+
+
+ WDIA25*       Wall unit, diagonal
+               • Can be planned as left-hand or right-hand unit.
+               • The end side is the short side = carcase depth 171 mm (planning dimension: 168 mm).
+               • The planning side is the long side = carcase depth 339 mm (planning dimension: 350 mm).
+               • Installation dimensions = 250 mm
+               • Planning adjacent pilasters is only possible in the program Sylt 706 with a pilaster depth 190.5 mm.
+               • In the Cascada 684 and Nordic 497 program, cottage style open shelf end units or pilasters may not be planned
+                 as the adjacent unit.
+               • If an upright at end of run with a thickness of 10 mm is planned, no cornice and light pelmet can be planned.
+               • For plans with an upright at end of run in a thickness of 10 and 16 mm, no cover shelf as a cornice shelf KBW16/25)*
+                 can be planned.
+
+
+
+
+M 10.28                                                                                                                Typen - EN

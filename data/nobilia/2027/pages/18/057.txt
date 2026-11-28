@@ -1,0 +1,88 @@
+Base units in special height                                                 Abbreviation                              Points
+                                                                                                                                          Price groups
+for handle-less kitchen LINE N / LINE ONE
+
+
+                                                                                                                        1 2 3 4 5 6 7
+
+
+
+
+                                                                                      Width in cm
+
+
+
+
+                                                                                                           Order-no.
+Side depth: 561 mm
+Carcase height: 432 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                  Base units, 432 mm high
+                           XL Base unit                             NU                30            -43    54633        222    241    246      262      279      282    —
+                           1 door                                   NU                40            -43    54634        263    273    287      304      310      316    —
+                                                                    NU                45            -43    54637        277    289    302      324      329      338    —
+                                                                    NU                50            -43    54635        291    306    316      343      348      359    —
+                                                                    NU                60            -43    54636        319    337    346      383      386      403    —
+                           XL Pull-out unit                         NUA               30            -43    54651        394    396    409      417      429      441    —
+                           1 pull-out                               NUA               40            -43    54652        436    439    452      459      468      476    —
+                                                                    NUA               45            -43    54653        453    459    474      484      495      509    —
+                                                                    NUA               50            -43    54654        476    481    494      504      512      521    —
+                                                                    NUA               60            -43    54655        521    525    537      549      562      575    —
+                                                                    NUA               80            -43    54656        557    564    583      602      618      632    —
+                                                                    NUA               90            -43    54657        587    595    611      639      656      673    —
+                                                                    NUA               100           -43    54658        641    653    673      701      726      750    —
+                                                                    NUA               120           -43    54659        701    710    739      781      809      837    —
+                           XL End of run pull-out unit Curve        NUAAC             45            -43    54661         —      —     6701     6802      —        —     —
+                           1 pull-out,                              NUAAC             60            -43    54662         —      —     7341     7402      —        —     —
+                           hinge side = enclosed front end
+                                                                    NUAAC             90            -43    54663         —      —     8681     8762      —        —     —
+                                                                                                                                1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+
+                                                                                                                       Please indicate LH or RH hinge!
+                           XL Angle filler                          NUPE                            -43    54176        137    141     164      174     182      191    —
+                           front material, 55 x 55 mm,
+                           required floor space: 635 x 635 mm,                                                         Planning dimensions = required floor space + 15 mm distance
+                           planning dimensions: 650 x 650 mm                                                           to wall for protruding units.
+
+                           as above, however variable               NUPE-V                          -43    54177        162    165     187      198     214      227    —
+                           from 35 to 155 mm,
+                           required floor space: 615 - 735 mm,                                                         Bracket changes are not permitted.
+                           planning dimensions: 630 - 750 mm,
+                           1st dimension = left /
+                           2nd dimension = right
+
+                           XL Front filler                          NUPD                20          -43    57236        104    106     124      133     138      143    —
+                           front material,
+                           width: 200 mm                                                                               Possible to adapt on site to minimum size of 30 mm.
+                                                                                                                       Please indicate LH or RH hinge!
+
+
+
+                           XL Front upright for room                NUWFR43             50           -95   55946        521    532     557      604     629      654    —
+                           designs                                  NUWFR43             50          -106   57964        533    545     571      643     669      695    —
+                           front material, mitre cut,
+                                                                    NUWFR43             50          -116   57967        567    581     617      691     717      744    —
+                           with recessed handle,
+                           width: 50 mm                                                                                Please indicate LH or RH hinge!
+                           NUWFR43 50-95: 953 mm deep                                                                  Dimensional changes are not possible.
+                           for two-sided islands with units of
+                           561 and 350 mm side depth
+
+                           NUWFR43 50-106: 1064 mm deep
+                           for two-sided islands with units of
+                           561 and 461 mm side depth
+
+                           NUWFR43 50-116: 1164 mm deep
+                           for two-sided islands with two units
+                           of 561 mm side depth
+
+                           XL Front at end of run upright           NUWF                43          -50    57961        428    435     448      485     495      508    —
+                           front material, mitre cut,
+                           with recessed handle,                                                                       Please indicate LH or RH hinge!
+                           width: 50 mm
+
+
+
+
+Typen - EN                                    You will find an explanation of the symbols at the front of the chapter index                                                        M 8.53

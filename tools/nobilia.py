@@ -9,7 +9,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / 'data/nobilia/2026'
+DATA = ROOT / 'data/nobilia/2027'
 TOPICS = [
  ('导言与总览', ['总览', '介绍', '导言']),
  ('门板', ['门板', 'front', 'fronts']),
@@ -33,52 +33,35 @@ ALIASES = {
 }
 
 def build(source, allow_incomplete=False):
- from pypdf import PdfReader
- files = sorted(Path(source).rglob('*.pdf'), key=lambda p:p.name)
- files = [p for p in files if re.match(r'0[0-9]_', p.name)]
- if len({p.name[:2] for p in files}) != len(files):
-  raise ValueError('Duplicate source file IDs; merge split parts before importing')
- if not files or (len(files) != 10 and not allow_incomplete):
-  raise ValueError('Expected PDFs 00–09; use --allow-incomplete to explicitly record missing files')
- provenance_path = DATA / 'split-sources/manifest.json'
- provenance = json.loads(provenance_path.read_text())['documents'] if provenance_path.exists() else []
+ files = sorted(Path(source).rglob('nobilia_2027_sales_manual_part*.pdf'), key=lambda p:p.name)
  docs = []
- for src in files:
-  chapter = src.name[:2]
-  dest = DATA / 'pdf' / src.name
+ next_page = 1
+ for index, src in enumerate(files, 1):
+  match = re.fullmatch(r'nobilia_2027_sales_manual_part(\d{2})_p(\d+)-(\d+)\.pdf', src.name)
+  part, start, end = map(int, match.groups())
+  assert part == index and start == next_page and src.stat().st_size < 32000000, src
+  info = subprocess.check_output(['pdfinfo', str(src)], text=True)
+  count = int(re.search(r'^Pages:\s+(\d+)', info, re.M)[1])
+  assert count == end-start+1
+  dest = DATA/'pdf'/src.name
   dest.parent.mkdir(parents=True, exist_ok=True)
-  if dest.exists() and dest.read_bytes() != src.read_bytes():
-   raise ValueError(f'Refusing to overwrite changed original: {dest}')
-  if src.resolve() != dest.resolve():
+  if dest.resolve() != src.resolve():
    shutil.copyfile(src, dest)
-  reader = PdfReader(dest)
-  # Poppler layout preserves spacing in tables; neither layout nor text proves cell associations.
-  text = subprocess.run(['pdftotext', '-layout', str(dest), '-'], check=True, capture_output=True).stdout.decode('utf-8')
-  pages = text.split('\f')
-  if pages[-1].strip() == '':
-   pages.pop()
-  if len(pages) != len(reader.pages):
-   raise ValueError(f'Page count mismatch: {src.name}')
+  bodies = subprocess.check_output(['pdftotext','-layout',str(dest),'-']).decode().split('\f')
+  assert bodies.pop() == '' and len(bodies) == count
   records = []
-  directory = DATA / 'pages' / chapter
-  directory.mkdir(parents=True, exist_ok=True)
-  for number, body in enumerate(pages, 1):
-   path = directory / f'{number:03}.txt'
+  for number, body in enumerate(bodies, 1):
+   path = DATA/'pages'/f'{part:02}'/f'{number:03}.txt'
+   path.parent.mkdir(parents=True, exist_ok=True)
    path.write_text(body, encoding='utf-8')
-   records.append({'manual_chapter': '10' if chapter == '09' and number >= 185 else chapter, 'page': number, 'path': str(path.relative_to(ROOT)), 'characters': len(body.strip()),
-                   'needs_visual_review': len(body.strip()) < 80,
-                   'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
-  source_parts = next((d['parts'] for d in provenance if d['filename'] == src.name), [])
-  docs.append({'source_parts':source_parts, 'chapter': chapter, 'title_zh': TOPICS[int(chapter)][0], 'filename': src.name,
-               'pdf': str(dest.relative_to(ROOT)), 'sha256': hashlib.sha256(dest.read_bytes()).hexdigest(),
-               'bytes': dest.stat().st_size, 'page_count': len(pages), 'pages': records})
- manifest = {'edition': '2025/2026 collection; sales manual 2026', 'import_date': '2026-10-07',
-             'source': 'User-uploaded split PDFs', 'extraction': 'pdftotext -layout; no OCR',
-             'missing_source_files': sorted(set(f'{i:02}' for i in range(10)) - {d['chapter'] for d in docs}),
-             'documents': docs, 'total_pages': sum(d['page_count'] for d in docs)}
- (DATA / 'manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
- print(json.dumps({'documents':len(docs), 'pages':manifest['total_pages'],
-                   'low_text_pages':sum(p['needs_visual_review'] for d in docs for p in d['pages'])}))
+   footer = re.search(r'^\s*M\s*(\d{1,2})\.\s*\d+\s{2,}|\s{2,}M\s*(\d{1,2})\.\s*\d+\s*$', body, re.M)
+   chapter = next((x.zfill(2) for x in footer.groups() if x), '') if footer else ''
+   records.append(dict(manual_chapter=chapter,page=number,manual_page=start+number-1,path=str(path.relative_to(ROOT)),characters=len(body.strip()),needs_visual_review=len(body.strip())<80,sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
+  docs.append(dict(chapter=f'{part:02}',title_zh=f'原册第 {start}–{end} 页',filename=src.name,pdf=str(dest.relative_to(ROOT)),bytes=dest.stat().st_size,sha256=hashlib.sha256(dest.read_bytes()).hexdigest(),page_count=count,pages=records))
+  next_page = end+1
+ assert len(docs)==25 and next_page==1143
+ manifest = dict(edition='Sales manual 2027',documents=docs,total_pages=next_page-1,missing_source_files=[])
+ (DATA/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
 def load():
  return json.loads((DATA / 'manifest.json').read_text(encoding='utf-8'))
@@ -100,7 +83,7 @@ def search(query, chapter=None, limit=8):
    folded = body.casefold()
    hits = [t for t in terms if re.search(r'(?<!\w)'+re.escape(t)+r'(?!\w)', folded)]
    exact = bool(q.strip()) and q in folded
-   routed = doc['chapter'] in routes or (page['manual_chapter'] == '10' and any(k in q for k in ['规划', '安装', '第10章', '第十章']))
+   routed = page['manual_chapter'] in routes or (page['manual_chapter'] == '10' and any(k in q for k in ['规划', '安装', '第10章', '第十章']))
    if not hits and not exact and not routed:
     continue
    score = 100 * exact + 10 * len(hits) + 5 * routed
@@ -108,15 +91,15 @@ def search(query, chapter=None, limit=8):
    relevant = [i for i,line in enumerate(lines) if any(t in line.casefold() for t in hits)]
    start = max(0, relevant[0]-1) if relevant else 0
    part = next((p for p in doc.get('source_parts',[]) if p['merged_start'] <= page['page'] <= p['merged_end']), None)
-   original = {'filename':part['filename'], 'pdf_page':page['page']-part['merged_start']+1} if part else None
-   results.append({'uploaded_source':original, 'source_file_id':doc['chapter'], 'chapter':page['manual_chapter'], 'title_zh':doc['title_zh'], 'pdf':doc['pdf'],
+   original = {'filename':part['filename'], 'pdf_page':page['page']-part['merged_start']+1} if part else {'filename':doc['filename'], 'pdf_page':page['page']}
+   results.append({'manual_page':page['manual_page'], 'uploaded_source':original, 'source_file_id':doc['chapter'], 'chapter':page['manual_chapter'], 'title_zh':doc['title_zh'], 'pdf':doc['pdf'],
                    'pdf_page':page['page'], 'printed_page_candidates':re.findall(r'M\s*\d{1,2}\.\s*\d+',body), 'text':page['path'], 'score':score,
                    'matched_terms':hits, 'excerpt':'\n'.join(lines[start:start+12])})
  return sorted(results,key=lambda r:(-r['score'],r['chapter'],r['pdf_page']))[:limit]
 
 def verify():
  manifest = load()
- assert len(manifest['documents']) + len(manifest['missing_source_files']) == 10
+ assert len(manifest['documents']) + len(manifest['missing_source_files']) == 25
  count = 0
  for doc in manifest['documents']:
   assert hashlib.sha256((ROOT/doc['pdf']).read_bytes()).hexdigest() == doc['sha256'], doc['pdf']
@@ -139,7 +122,7 @@ def main():
  commands = parser.add_subparsers(dest='command',required=True)
  b = commands.add_parser('build'); b.add_argument('source'); b.add_argument('--allow-incomplete',action='store_true')
  s = commands.add_parser('search'); s.add_argument('query'); s.add_argument('--chapter', choices=[f'{i:02}' for i in range(11)]); s.add_argument('--limit',type=int,default=8)
- p = commands.add_parser('page'); p.add_argument('chapter',choices=[f'{i:02}' for i in range(10)]); p.add_argument('number',type=int)
+ p = commands.add_parser('page'); p.add_argument('chapter',choices=[f'{i:02}' for i in range(1,26)]); p.add_argument('number',type=int)
  commands.add_parser('verify')
  args = parser.parse_args()
  if args.command == 'build': build(args.source,args.allow_incomplete)

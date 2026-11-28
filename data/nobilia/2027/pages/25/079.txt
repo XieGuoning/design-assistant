@@ -1,0 +1,69 @@
+Permissible brand-name ceramic hand basins for bathroom vanity unit BWSAM*-58
+
+                                 Manufacturer                           Required                                  nobilia              required
+ Manufacturer     Model                            Colour designation                         nobilia code
+                                 Item no.                               carcase width in mm                     order no.   carcase depth in mm
+ Duravit          D-Code         03426500002       White                600                   BWSAM60-58            2336                   441
+ Duravit          D-Code         03428500002       White                800                   BWSAM80-58            2337                   441
+ Duravit          D-Code         03421000002       White                1000                  BWSAM100-58           2339                   441
+ Duravit          D-Code         03481200002       White                1200                  BWSAM120-58           2340                   441
+ Duravit          D-Neo          2367600000        White                600                   BWSAM60-58            2336                   451
+ Duravit          D-Neo          2367800000        White                800                   BWSAM80-58            2337                   451
+ Duravit          D-Neo          2369800000        White                800                   BWSAM80-58            2337                   451
+ Duravit          D-Neo          2367100000        White                1000                  BWSAM100-58           2339                   451
+ Duravit          ME by Starck   2336630000        White                600                   BWSAM60-58            2336                   461
+ Duravit          ME by Starck   2336830000        White                800                   BWSAM80-58            2337                   461
+ Duravit          ME by Starck   2346830000        White                800                   BWSAM80-58            2337                   461
+ Duravit          ME by Starck   2336100000        White                1000                  BWSAM100-58           2339                   461
+ Duravit          ME by Starck   2336120000        White                1200                  BWSAM120-58           2340                   461
+ Duravit          ME by Starck   2361120000        White                1200                  BWSAM120-58           2340                   461
+ Duravit          Vero           0454600000        White                600                   BWSAM60-58            2336                   441
+ Duravit          Vero           0454800000        White                800                   BWSAM80-58            2337                   441
+ Duravit          Vero           0454120000        White                1200                  BWSAM120-58           2340                   441
+ Duravit          Viu            2344630000        White                600                   BWSAM60-58            2336                   461
+ Duravit          Viu            2344830000        White                800                   BWSAM80-58            2337                   461
+ Duravit          Viu            2344100000        White                1000                  BWSAM100-58           2339                   461
+ Duravit          Viu            2344120000        White                1200                  BWSAM120-58           2340                   461
+ Duravit          Viu            2344120024        White                1200                  BWSAM120-58           2340                   461
+ Geberit          Acanto         500.620.01.2      White                600                   BWSAM60-58            2336                   451
+ Geberit          Citterio       500.544.01.1      White                600                   BWSAM60-58            2336                   461
+ Geberit          Citterio       500.547.01.1      White                900                   BWSAM90-58            2338                   461
+ Geberit          Citterio       500.553.01.1      White                1200                  BWSAM120-58           2340                   461
+ Geberit          iCon           124060000         White                600                   BWSAM60-58            2336                   451
+ Geberit          iCon           124090000         White                900                   BWSAM90-58            2338                   451
+ Geberit          iCon           124020000         White                1200                  BWSAM120-58           2340                   451
+ Geberit          iCon           124025000         White                1200                  BWSAM120-58           2340                   451
+ Geberit          Xeno           500.530.01.1      White                600                   BWSAM60-58            2336                   451
+ Geberit          Xeno           500.532.01.1      White                900                   BWSAM90-58            2338                   451
+ Geberit          Xeno           500.550.01.1      White                1200                  BWSAM120-58           2340                   451
+ Geberit          Xeno           500.551.01.1      White                1200                  BWSAM120-58           2340                   451
+ Ideal Standard   Connect Air    E028901           White (alpine)       600                   BWSAM60-58            2336                   431
+ Ideal Standard   Connect Air    E027901           White (alpine)       800                   BWSAM80-58            2337                   431
+ Ideal Standard   Connect Air    E027401           White (alpine)       1000                  BWSAM100-58           2339                   431
+ Ideal Standard   Connect Air    E027301           White (alpine)       1200                  BWSAM120-58           2340                   431
+ Ideal Standard   Strada II      T299101           White (alpine)       600                   BWSAM60-58            2336                   431
+ Ideal Standard   Strada II      T300301           White (alpine)       800                   BWSAM80-58            2337                   431
+ Ideal Standard   Strada II      T300401           White (alpine)       1000                  BWSAM100-58           2339                   431
+ Ideal Standard   Strada II      T363501           White (alpine)       1000                  BWSAM100-58           2339                   431
+ Ideal Standard   Strada II      T300501           White (alpine)       1200                  BWSAM120-58           2340                   431
+ Ideal Standard   Strada II      T363601           White (alpine)       1200                  BWSAM120-58           2340                   431
+ V&B              Avento         41586001          Alpine white         600                   BWSAM60-58            2336                   441
+ V&B              Avento         41568001          Alpine white         800                   BWSAM80-58            2337                   441
+ V&B              Avento         4156A501          Alpine white         1000                  BWSAM100-58           2339                   441
+ V&B              Avento         4A23CK01          Alpine white         1200                  BWSAM120-58           2340                   441
+ V&B              Subway 2.0     71136001          Alpine white         600                   BWSAM60-58            2336                   441
+ V&B              Subway 2.0     71758G01          Alpine white         800                   BWSAM80-58            2337                   441
+ V&B              Subway 2.0     71751G01          Alpine white         1000                  BWSAM100-58           2339                   441
+ V&B              Subway 3.0     4A706001          Alpine white         600                   BWSAM60-58            2336                   441
+ V&B              Subway 3.0     4A708001          Alpine white         800                   BWSAM80-58            2337                   441
+ V&B              Subway 3.0     4A70A501          Alpine white         1000                  BWSAM100-58           2339                   441
+                                                                                                                                                  Hand basins and basin tops
+
+
+
+
+                                                                                                                                                  6
+You can also find an up-to-date overview of suitable furniture hand basins of brand-name manufacturers for the bathroom vanity unit BWSAM*-58
+on the extranet.
+
+Brand manufacturers hand basin - EL/EN                                                                                                 Z 6.27

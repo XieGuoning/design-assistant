@@ -1,0 +1,83 @@
+           Lighting                                                                       Abbreviation
+
+
+
+
+                                                                                                  Width in cm
+
+
+
+                                                                                                                Order-no.
+
+
+                                                                                                                              Points
+                                                 Light fixtures Hue Spot
+                         LED built-in / top-mounted light Hue Spot White Color        LHSPOT                    15161         110
+                         Ambiance
+                         Black
+                         LED - 2.5 W / 24 V DC, 2200 - 6500 K RGBTW
+                         2000 mm connection cable, 6 pins to starter set.
+                         Diameter: 81 mm, height 16 mm,
+                         installation depth: 13 mm , drill diameter: 68 mm
+                         For installation in glass wall units, cornice and bridging
+                         shelves.
+                         Energy efficiency rating G
+                         Complete range of functions only in conjunction with
+                         BRIDGEH 15082 and the Hue app.
+
+                         LED built-in / top-mounted light Hue Spot White Color        LHSPOT-SET                15164         544
+                         Ambiance
+                         3 LED lights Hue Spot White Color Ambiance
+                         (type 15161)
+                         1 LED starter set Hue White & Color Ambiance (type 15077)
+                         Energy efficiency rating G
+
+                         LED extension cable, 2000 mm                                 VK-LEDH                   15916          50
+                         for extending the connection cable to the distributor
+                         of the built-in light Hue Spot White Color Ambiance
+
+
+
+
+                      Converter for built-in light Hue, White & Color Ambiance
+                         LED starter set Hue White & Color Ambiance,                  LSET-HA60                 15077         239
+                         consisting of:
+                         LED converter 60 W / 24 V DC RGBTW,
+                         2000 mm connection cable with plug
+                         with 6 input distributor for 6-pin connecting cable
+                         including 4-channel ZigBee Tap Dial remote control
+                         for controlling up to four lighting groups,
+                         2000 mm power cable with plug.
+
+
+
+
+4
+                         Complete range of functions only in conjunction with
+                         BRIDGEH 15082 and the Philips Hue app.
+                         Cannot be used together with safety box Glasgow SIBOX!
+                         Usable for MP-LHA-U, MP-LHA-O and LHSPOT.
+Lighting
+
+
+
+
+                         as above, however                                            LSET-HB60                 15938         228
+                         Usable for MP-LHB-U and MP-LHB-O.
+
+                         LED follow-up set Hue White & Color Ambiance,                LFSET-HA60                15078         161
+                         consisting of:
+                         LED converter 60 W / 24 V DC RGBTW,
+                         including 2000 mm connecting cable to Zigbee receiver
+                         with 6 input distributor for 6-pin connecting cable,
+                         2000 mm power cable with plug.
+                         Cannot be used together with safety box Glasgow SIBOX!
+                         Usable for MP-LHA-U, MP-LHA-O and LHSPOTB.
+
+                         as above, however                                            LFSET-HB60                15941         151
+                         Usable for MP-LHB-U and MP-LHB-O.
+
+
+
+
+           Z 4.10                                                                                                           ZUB - EN

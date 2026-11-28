@@ -1,0 +1,51 @@
+                             Planning Instructions
+              Diagonal units
+
+
+UDIAAD*15     Diagonal pull-out unit
+              • Can be planned as LH or RH version.
+              • When planned at the end of run, the short side = 421 mm carcase depth becomes the visible end side (planning
+                dimension: 418 mm).
+              • Planning side = long side = 550 mm carcase depth (planning dimension: 561 mm).
+              • Installation dimension = 150 mm, observe a possible worktop overhang at this point.
+              • The delivery includes plinth.
+              • If this unit is used as a protruded solution, the protrusion must amount to 143 mm. Can be used, for instance,
+                for protruding ovens.
+              • For plans without upright panels, a worktop depth of 585 mm and 600 mm is possible.
+              • For plans with upright panels in a thickness of 10 and 16 mm, a panel depth of 440 mm and a worktop depth of
+                600 mm is required.
+              • For plans with upright panels in a thickness of 25 mm, a panel depth of 436 mm and a worktop depth of 600 mm
+                is required.
+              • For plans with upright panels in a thickness of 50 mm, a panel depth of 440 mm with a worktop depth of 585 mm
+                and 600 mm is possible.
+              • For plans with pilasters in a thickness of 50 mm, a pilaster depth of 440.5 mm in the program Sylt 706 and a pilaster
+                depth of 443 mm in the program Cascada 684 and Nordic 497 with a worktop depth of 585 mm and 600 mm are
+                possible.
+
+
+
+
+UDIA(A)D*25   Diagonal pull-out unit
+              • Can be planned as LH or RH version.
+              • When planned at the end of run, the short side = 382 mm carcase depth becomes the visible end side (planning
+                dimension: 379 mm).
+              • Planning side = long side = 550 mm carcase depth (planning dimension: 561 mm).
+              • Installation dimension = 250 mm, observe a possible worktop overhang at this point.
+              • The delivery includes plinth feet.
+              • If this unit is used as a protruded solution, the protrusion must amount to 182 mm. Can be used, for instance,
+                for protruding ovens.
+              • For plans without upright panels, a worktop depth of 585 mm and 600 mm is possible.
+              • For plans with upright panels in a thickness of 10 and 16 mm, a panel depth of 401 mm and a worktop depth of
+                600 mm is required.
+              • For plans with upright panels in a thickness of 25 mm, a panel depth of 397 mm and a worktop depth of 600 mm
+                is required.
+              • For plans with upright panels in a thickness of 50 mm, a panel depth of 401 mm with a worktop depth of 585 mm
+                and 600 mm is possible.
+              • For plans with pilasters in a thickness of 50 mm, a pilaster depth of 401.5 mm in the program Sylt 706 and a pilaster
+                depth of 404 mm in the program Cascada 684 and Nordic 497 with a worktop depth of 585 mm and 600 mm are
+                possible. Pilasters in Cascada 684 and Nordic 497 are only possible in conjunction with the pull-out unit.
+
+
+
+
+Typen - EN                                                                                                                 M 10.27

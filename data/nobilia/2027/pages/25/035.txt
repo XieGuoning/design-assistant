@@ -1,0 +1,96 @@
+Lighting                                                              Abbreviation
+
+
+
+
+                                                                             Width in cm
+
+
+
+                                                                                           Order-no.
+
+
+                                                                                                       Points
+           Wattage for LED lighted designs in shelf units and niche
+           claddings
+
+           MP-RLA:
+           shelf width 150 mm: 0.78 W
+           shelf width 200 mm: 1.17 W
+           shelf width 300 mm: 1.95 W
+           shelf width 400 mm: 2.73 W
+           shelf width 450 mm: 3.12 W
+           shelf width 500 mm: 3.51 W
+           shelf width 600 mm: 4.29 W
+
+           MP-NGML and MP-NGMC:
+           per every 1000 mm length: 6.5 W
+
+           MP-NGMS:
+           carcase height 1512 mm: 12 W
+           carcase height 1584 mm: 12.4 W
+           carcase height 2016 mm: 16 W
+           carcase height 2088 mm: 16.4 W
+           carcase height 2160 mm: 17.1 W
+           carcase height 2232 mm: 17.8 W
+           carcase height 3000 mm: 23.8 W
+
+           MP-NVLA and NKPL:
+           per every 1000 mm length: 12 W
+
+           MP-RSBLP:
+           shelf width 300 / 400 mm: 3 W
+           shelf width 450 / 500 mm: 4.5 W
+           shelf width 600 mm: 6 W
+           shelf width 800 mm: 9 W
+           shelf width 900 mm: 10.5 W
+
+           MP-RSBL:
+           shelf width 300 / 400 mm: 3.1 W
+           shelf width 450 / 500 mm: 4.65 W
+           shelf width 600 mm: 6.2 W
+           shelf width 800 mm: 9.3 W
+           shelf width 900 mm: 10.85 W
+
+           MP-SRL:
+
+
+
+
+                                                                                                                4
+           highboard height, 1512 mm: 17.8 W
+           highboard height XL, 1584 mm: 18.7 W
+           tall unit height 1, 2016 mm: 23.9 W
+           tall unit height 1 XL, 2088 mm: 24.8 W
+           dresser unit height 1, 1258 mm: 14.8 W
+
+
+
+
+                                                                                                                Lighting
+           MP-LWSP:
+           fianco laterale: 8.52 W
+
+           MP-SEL:
+           per 1000 mm length: 14.4 W
+
+           Wattage for LED light designs in wall units
+           for Hue
+
+           MP-LHA:
+           unit width 200 - 600 mm: 2.5 W
+           unit width 800 - 1200 mm: 5 W
+
+           MP-LHB and MP-WBLHB:
+           unit / shelf width 300 / 350 / 400 mm: 4.63 W
+           unit / shelf width 450 / 500 mm: 6.95 W
+           unit / shelf width 550 / 600 / 650 mm: 9.26 W
+           unit / shelf width 700 / 800 mm: 13.89 W
+           unit / shelf width 900 mm: 16.2 W
+           unit / shelf width 1000 mm: 18.51 W
+           unit / shelf width 1100 / 1200 mm: 23.14 W
+
+
+
+
+ZUB - EN                                                                                               Z 4.13

@@ -1,0 +1,87 @@
+Base units                                                                 Abbreviation                            Points
+
+                                                                                                                                Price groups
+                                                                                                                    1 2 3 4 5 6 7
+
+
+
+
+                                                                                      Width in cm
+
+
+
+
+                                                                                                       Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                    Corner base units
+For corner base units, please observe the following information:   The corner unit can be dismantled on site.
+                                                                   For units with two doors, the handle is positioned on the left-hand door.
+                            Corner base unit                       UDTE                 80            31292         955 958 1.015 1.028 1.029 1.061 1.092
+                            2 continuous doors,                    UDTE                 90            31293        1.041 1.042 1.095 1.120 1.123 1.175 1.224
+                            opening angle: 165°,
+                            1 shelf                                                                                Do not plan protruded designs directly adjacent.
+                                                                                                                   UDTE80: Not possible with handle profile 316.
+                            Corner base unit                       UTE                  80            35292        1.004 1.005 1.061 1.073 1.0751 1.118 1.161
+                            2 pinned doors,                        UTE                  90            35293        1.081 1.082 1.127 1.175 1.1761 1.223 1.269
+                            opening angle: 165°,                                                                                       1) ­Except ­Inline 526
+                            1 shelf
+                                                                                                                   Do not plan protruded designs directly adjacent.
+                                                                                                                   UTE80: Not possible with handle profile 316.
+                            Corner base unit                       UEDTK                80            30289        1.566 1.573 1.630 1.651 1.654 1.670 1.683
+                            2 continuous doors,                    UEDTK                90            31289        1.652 1.654 1.708 1.747 1.754 1.785 1.817
+                            opening angle: 165°,
+                            1 revolving carousel with                                                              Do not plan protruded designs directly adjacent.
+                            2 (3/4 circle) wooden shelves and
+                            metal railing, rotates 360°,                                                           UEDTK80: Not possible with handle profile 316.
+                            height adjustable
+
+                            Corner base unit                       UETK                 80            21289        1.619 1.629 1.681 1.708 1.7091 1.723 1.738
+                            2 pinned doors,                        UETK                 90            22289        1.692 1.700 1.745 1.809 1.8101 1.830 1.850
+                            opening angle: 165°,                                                                                       1) ­Except ­Inline 526
+                            1 revolving carousel with
+                            2 (3/4 circle)wooden shelves and                                                       Do not plan protruded designs directly adjacent.
+                            metal railing, rotates 360°,
+                            height adjustable                                                                      UETK80: Not possible with handle profile 316.
+
+                            Corner base unit with carousel         UEDK                 80            21092        1.418 1.432 1.485 1.510 1.515 1.552 1.588
+                            2 continuous doors,                    UEDK                 90            21093        1.491 1.494 1.543 1.588 1.592 1.624 1.654
+                            unit height: 750 mm,
+                            1 revolving carousel with                                                              The corner unit can be disassembled on site!
+                            2 wooden shelves and
+                            metal railing, rotates 360°,                                                           Handle on the right door.
+                            height adjustable top shelf                                                            If planned at end of run, a support panel is required!
+                                                                                                                   Only possible from a plinth height of 100 mm.
+                                                                                                                   UEDK80: Not possible with handle profile 316.
+                            Corner base unit with carousel         UEK                  80            25092        1.465 1.483 1.525 1.556 1.5611 1.602 1.643
+                            2 pinned doors,                        UEK                  90            25093        1.534 1.539 1.586 1.646 1.6471 1.668 1.686
+                            unit height: 750 mm,                                                                                       1) ­Except ­Inline 526
+                            1 revolving carousel with
+                            2 wooden shelves and                                                                   Handle is positioned on the right-hand door.
+                            metal railing, rotates 360°,
+                            height adjustable top shelf                                                            If planned at end of run, a support panel is required!
+                                                                                                                   Only possible from a plinth height of 100 mm.
+                                                                                                                   UEK80: Not possible with handle profile 316.
+                            Chamfered corner base unit             UED                  80            31072         859     874     887      916 919 929 940
+                            1 continuous door,                     UED                  90            31080         930     949     973     1.009 1.011 1.035 1.056
+                            1 shelf
+                                                                                                                   Not possible with screw-on bar handle 315.
+                            Additional shelf                       EBE                  80            7228          84      84      84       84       84    84       84
+                            for unit UE(D) 80/90*                  EBE                  90            7229          87      87      87       87       87    87       87
+
+                                                                                                                   Shelf can only be fitted on site during installation!
+                            Chamfered corner base unit             UE                   80             072          879     903     916      938 9451     958 968
+                            1 pinned door,                         UE                   90             080          959     979     997     1.031 1.0481 1.067 1.085
+                            1 shelf                                                                                                    1) ­Except ­Inline 526
+
+                                                                                                                   Not possible with screw-on bar handle 315.
+                            Additional shelf                       EBE                  80            7228          84      84      84       84       84    84       84
+                            for unit UE(D) 80/90*                  EBE                  90            7229          87      87      87       87       87    87       87
+
+                                                                                                                   Shelf can only be fitted on site during installation!
+
+
+
+Typen - EN                                   You will find an explanation of the symbols at the front of the chapter index                                                       M 3.9

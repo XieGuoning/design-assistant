@@ -1,0 +1,93 @@
+Base units                                                                  Abbreviation                          Points
+
+                                                                                                                              Price groups
+                                                                                                                   1 2 3 4 5 6 7
+
+
+
+
+                                                                                      Width in cm
+
+
+
+
+                                                                                                      Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                     Half-corner units
+For half-corner cabinets, please note the following information:    The space requirement must be specified with the order. Adjustments on site are not possible.
+                             Corner base unit                       UED              90-40           32083         508    531     565     628     631     658     684
+                             1 continuous door,                     UED              90-45           32087         511    534     573     638     639     670     698
+                             1 shelf,
+                                                                    UED              100-50          32096         539    560     603     666     691     715     737
+                             1 angle filler
+                             Carcase widths: 900, 1000 mm           UED              100-60          32099         545    564     608     691     692     733     773
+                             Planning dimensions (variable):
+                             650 (630 - 750) x ...
+                             *90-40: ... 1050 (1030 - 1150) mm
+                             *90-45: ... 1100 (1080 - 1200) mm
+                             *100-50: ... 1150 (1130 - 1250) mm
+                             *100-60: ... 1250 (1230 - 1350) mm
+
+                             Corner base unit                       UE               90-40           20083         685    728     762     821     825     850     874
+                             1 drawer,                              UE               90-45           20087         692    730     766     827     829     859     889
+                             1 door,
+                                                                    UE               100-50          20096         715    762     801     865     878     906     933
+                             1 shelf,
+                             1 angle filler                         UE               100-60          20099         721    773     810     884     887     927     966
+                             Carcase widths: 900, 1000 mm
+                             Planning dimensions (variable):
+                             650 (630 - 750) x ...
+                             *90-40: ... 1050 (1030 - 1150) mm
+                             *90-45: ... 1100 (1080 - 1200) mm
+                             *100-50: ... 1150 (1130 - 1250) mm
+                             *100-60: ... 1250 (1230 - 1350) mm
+
+                             Corner base unit                       UEDBD            90-40           23095         896    933      967    1.029   1.030   1.056   1.083
+                             1 continuous door,                     UEDBD            90-45           23086         901    938      973    1.037   1.038   1.069   1.098
+                             2 wooden rotary shelves with metal
+                                                                    UEDBD            100-50          23094         959    987     1.031   1.098   1.101   1.135   1.167
+                             railing,
+                             1 angle filler                         UEDBD            100-60          23088         965    992     1.042   1.110   1.111   1.154   1.197
+                             Carcase widths: 900, 1000 mm
+                             Planning dimensions (variable):                                                      Cannot be planned with 461 mm side depth!
+                             650 (630 - 750) x ...
+                             *90-40: ... 1050 (1030 - 1150) mm
+                             *90-45: ... 1100 (1080 - 1200) mm
+                             *100-50: ... 1150 (1130 - 1250) mm
+                             *100-60: ... 1250 (1230 - 1350) mm
+
+                             Corner base unit                       UEBD             90-40           26095        1.085   1.134   1.163   1.222   1.223   1.249   1.273
+                             1 drawer,                              UEBD             90-45           26086        1.088   1.136   1.169   1.228   1.231   1.261   1.289
+                             1 door,
+                                                                    UEBD             100-50          26094        1.146   1.189   1.228   1.290   1.293   1.327   1.359
+                             2 wooden carousel shelves with metal
+                             railing,                               UEBD             100-60          26088        1.154   1.197   1.243   1.306   1.308   1.351   1.395
+                             1 angle filler
+                             Carcase widths: 900, 1000 mm                                                         Cannot be planned with 461 mm side depth!
+                             Planning dimensions (variable):
+                             650 (630 - 750) x ...
+                             *90-40: ... 1050 (1030 - 1150) mm
+                             *90-45: ... 1100 (1080 - 1200) mm
+                             *100-50: ... 1150 (1130 - 1250) mm
+                             *100-60: ... 1250 (1230 - 1350) mm
+
+                             Corner unit with swivel pull-out       UEDSA            90-45           23190        1.797 1.829 1.867 1.929 1.930 1.960 1.990
+                             1 continuous door,                     UEDSA            100-50          23191        1.809 1.837 1.884 1.946 1.953 1.984 2.015
+                             2 wooden swivel tablars with metal
+                                                                    UEDSA            100-60          23192        1.812 1.846 1.893 1.961 1.964 2.005 2.046
+                             railing, height adjustable,
+                             1 angle filler                                                                       Do not plan protruded designs directly adjacent.
+                             Carcase widths: 900, 1000 mm
+                             Planning dimensions (variable):                                                      Cannot be planned with 461 mm side depth!
+                             650 (630 - 750) x ...
+                             *90-45: ... 1100 (1080 - 1200) mm
+                             *100-50: ... 1150 (1130 - 1250) mm
+                             *100-60: ... 1250 (1230 - 1350) mm
+
+
+
+
+M 3.10                                       You will find an explanation of the symbols at the front of the chapter index                                                Typen - EN

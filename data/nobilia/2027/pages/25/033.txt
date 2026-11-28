@@ -1,0 +1,49 @@
+Lighting                                                                        Abbreviation
+
+
+
+
+                                                                                       Width in cm
+
+
+
+                                                                                                     Order-no.
+
+
+                                                                                                                 Points
+                Accessories for lighting systems Hue, 24 V
+           4- channel Hue Tap Dial remote control                            FBHTD4K                 15079        87
+           ZigBee Hue remote control for controlling
+           up to four lighting groups.
+           Setting wheel for infinitely variable or incremental adjustment
+           of hues, colour temperature and dimming level.
+           Complete range of functions only in conjunction with
+           BRIDGEH 15082 and the Philips Hue app.
+           Usable for BRIDGEH, LNHLG*(-E), LSET-HA* and
+           LFSET-HA.
+
+           Hue Bridge for LED starter and follow-up sets with ZigBee         BRIDGEH                 15082       106
+           Smart switch centre for connecting
+           LED starter and follow-up sets with ZigBee.
+           Voice command or app control of up to
+           50 units.
+           Includes 1000 mm Ethernet network cable for connection
+           to the home network.
+           Input voltage: 230 V AC
+           Radio standard: Zigbee
+           Degree of protection: IP 20
+           Connection: Power supply with plug and 1500 mm connection
+           cable.
+           Usable for LSET-SMART36/60 (-FB), LNHLG*(-E), LSET-HA*
+           and LFSET-HA.
+
+
+
+
+                                                                                                                           4
+                                                                                                                           Lighting
+
+
+
+
+ZUB - EN                                                                                                          Z 4.11

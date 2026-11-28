@@ -1,0 +1,64 @@
+Boilerhousings                                                 Abbreviation                             Points
+
+                                                                                                                   Price groups
+                                                                                                         1 2 3 4 5 6 7
+
+
+
+
+                                                                         Width in cm
+
+
+
+
+                                                                                            Order-no.
+                                                         Boiler Housings
+                 Boiler Housing                        WWB                 60          -1   30457        305    313   349   400   408   435   459
+                 1 door,
+                 height: 720 mm,
+                 side depth: 350 mm
+
+                 side depth: 450 mm                    WWBT                60          -1   34457        335    346   380   432   441   466   491
+
+                 Boiler Housing                        WWB                 60          -2   40457        314    329   360   418   426   459   490
+                 1 door,
+                 height: 792 mm,
+                 side depth: 350 mm
+
+                 side depth: 450 mm                    WWBT                60          -2   42457        349    362   394   452   461   492   524
+
+                 Boiler Housing                        WWB                 60          -3   50458        328    343   372   439   447   484   519
+                 1 door,
+                 height: 864 mm,
+                 side depth: 350 mm
+
+                 side depth: 450 mm                    WWBT                60          -3   54458        362    378   407   473   483   518   553
+
+                 Dresser unit for boiler               AWB                 60          -1   32467        351    367   426   498   514   563   611
+                 1 door,
+                 1 fixed panel
+                 height: 1258 mm,
+                 side depth: 350 mm
+
+                 side depth: 450 mm                    AWBT                60          -1   36467        389    407   468   537   553   603   653
+
+                 Dresser unit for boiler               AWB                 60          -2   41467        364    381   441   519   535   588   643
+                 1 door,
+                 1 fixed panel
+                 height: 1330 mm,
+                 side depth: 350 mm
+
+                 side depth: 450 mm                    AWBT                60          -2   45467        404    422   481   559   575   629   684
+
+                 Dresser unit for boiler               AWB                 60          -3   51468        374    397   452   537   553   634   675
+                 1 door,
+                 1 fixed panel
+                 height: 1402 mm,
+                 side depth: 350 mm
+
+                 side depth: 450 mm                    AWBT                60          -3   55468        417    439   493   581   597   676   716
+
+
+
+
+Typen - EN                       You will find an explanation of the symbols at the front of the chapter index                                             M 7.57

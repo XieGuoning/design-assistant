@@ -1,0 +1,98 @@
+Wall units 720 mm high                                                  Abbreviation                              Points
+
+                                                                                                                               Price groups
+Side depth: 350 mm
+
+                                                                                                                   1 2 3 4 5 6 7
+Carcase height: 720 mm
+
+
+
+
+                                                                                  Width in cm
+
+
+
+
+                                                                                                      Order-no.
+Wall unit height 1
+
+
+                         Wall unit for microwave                 WM                 50          -1    31567        270    281     288      312      314    322    331
+                         1 aperture depending on appliance       WM                 60          -1    31568        281    291     307      328      335    344    352
+                         height,
+                         1 flap                                                                                   Cut to size front possible, door is adjusted to fit appliance
+                                                                                                                  height!
+
+                         Corner wall unit, diagonal              WED                65          -1    31150        625    643     666      695      706    718    731
+                         1 door: 394 mm wide,
+                         opening angle 90°,                                                                       Do not plan next to protruding cooker hood!
+                         2 shelves,
+                                                                                                                  Not possible with screw-on bar handle 315.
+                         planning dimensions: 650 x 650 mm
+
+                         Corner wall unit                        WE                 60          -1    32160        720 737 776 817 824 845 864
+                         2 doors with 165°-hinges,               WE                 65          -1    32165        763 780 817 866 874 901 928
+                         2 shelves,
+                                                                 WE                 80          -1    32168        938 959 1.005 1.081 1.088 1.135 1.179
+                         hinged side = first door to be opened
+                                                                 WE                 90          -1    32169       1.015 1.040 1.092 1.186 1.191 1.251 1.308
+
+                                                                                                                  Do not plan adjacent protruding cooker hoods and tall units!
+                         Corner wall unit                        WE60-20                        -1    32677        405    407     435      469      480    497    515
+                         1 door,                                 WE80-35                        -1    32687        456    464     497      532      551    580    607
+                         1 angle filler,
+                                                                 WE90-45                        -1    32697        490    492     520      564      581    618    653
+                         2 shelves
+                         Carcase widths: 600, 782, 882 mm                                                         The space requirement must be specified with the order.
+                         Planning dimensions (variable):                                                          Adjustments on site are not possible.
+                         450 (390 - 500) x ...
+                         WE60-20: ...650 (630 - 700) mm                                                           Space requirement of 390 to 449 mm, only handleless planning
+                         WE80-35: ...800 (790 - 850) mm                                                           with opening support (PTO5 / PTO5-BS) andsurcharge WOG or
+                         WE90-45: ...900 (890 - 950) mm                                                           drilling pattern 17 and 19 are possible!
+
+                         Wall unit, diagonal                     WDIA               25          -1    32058        347    360     378      401      4061   417    426
+                         1 full-length door,                                                                                          1) ­Except ­Inline 526
+                         2 shelves
+                         side depth: 339 / 171 mm,                                                                To be planned at end of run!
+                         planning dimensions: 350 / 168 mm
+                                                                                                                  In the Cascada 684 and Nordic 497 program, cottage style
+                                                                                                                  open shelf end units or pilasters may not be planned as the
+                                                                                                                  adjacent unit.
+                                                                                                                  An opening angle limiter OWBDIA85* is included for plans with
+                                                                                                                  a cottage style open shelf end unit or a pilaster in the program
+                                                                                                                  Sylt 706 as well as an upright at end of run.
+                                                                                                                  Handleless versions are not possible.
+                                                                                                                  Not possible with bar handle 240 / 430 and screw-on bar handle
+                                                                                                                  315 and handle profile 316.
+
+
+                                          Wall units for shelf insert Case, 720 mm high
+                         Shelf insert Case                       CE               30            -29   65801        333    333     333      333      333    333    333
+                         for 350 mm side depth,                  CE               40            -29   65802        349    349     349      349      349    349    349
+                         usable depth: 290 mm
+                                                                 CE               45            -29   65803        359    359     359      359      359    359    359
+                         Available colours:                      CE               50            -29   65804        369    369     369      369      369    369    369
+                         No. 097 Havana oak reproduction         CE               60            -29   65805        385    385     385      385      385    385    385
+                         No. 198 Sierra oak reproduction         CE               80            -29   65806        450    450     450      450      450    450    450
+                         No. 354 Concrete Slate Grey
+                         reproduction                            CE               90            -29   65807        467    467     467      467      467    467    467
+                         No. 399 Milano walnut reproduction      CE               100           -29   65808        489    489     489      489      489    489    489
+                                                                 CE               120           -29   65841        524    524     524      524      524    524    524
+                         Wall unit for                           WCU              30             -1   32822        182    214     245      248      258    267    276
+                         shelf insert Case                       WCU              40             -1   32823        200    227     252      265      272    284    295
+                         Shelf insert height: 285 mm,
+                                                                 WCU              45             -1   32824        213    235     255      272      282    293    305
+                         1 door
+                                                                 WCU              50             -1   32825        222    243     259      282      290    303    314
+                                                                 WCU              60             -1   32826        240    259     264      298      306    319    333
+
+                                                                                                                  Not available with lighting designs MP-LA (7961), MP-WOG
+                                                                                                                  (7936) and MP-WOGL (7937).
+                                                                                                                  Shelf insert Case CE*-29 is required and must be included in
+                                                                                                                  the order.
+
+
+
+
+M 7.16                                    You will find an explanation of the symbols at the front of the chapter index                                                  Typen - EN

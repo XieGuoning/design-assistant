@@ -1,0 +1,101 @@
+Wall units 720 mm high                                                  Abbreviation                             Points
+                                                                                                                                    Price groups
+for handle-less kitchen LINE N
+
+
+                                                                                                                  1 2 3 4 5 6 7
+
+
+
+
+                                                                                  Width in cm
+
+
+
+
+                                                                                                     Order-no.
+Side depth: 350 mm
+Carcase height: 720 mm
+Wall unit height 1
+
+                                                             Wall units, 720 mm high
+                         Surcharge for different glass choice   MP-GW                                7900         61      61      61      61      61      61     61
+                         for glass variants:
+                         for glass variants:                                                                     Surcharge per unit.
+                         no. 02 Matt glass
+                         (not for program Frame 419)
+                         no. 39 Black glass
+                         (not for program Frame 419)
+                         no. 23 Ribbed glass
+                         (only for program Frame 419)
+
+                         Wall unit                              NW                20            -1   64002        240    252     263     282     284     292     —
+                         1 door,                                NW                25            -1   64625        251    264     276     300     302     311     —
+                         2 shelves
+                                                                NW                30            -1   64003        262    273     292     315     320     332     —
+                                                                NW                35            -1   64035        272    285     307     331     335     351     —
+                                                                NW                 40           -1   64004        282    298     318     350     352     371     —
+                                                                NW                 45           -1   64045        299    310     327     367     372     389     —
+                                                                NW                 50           -1   64005        302    315     342     381     385     411     —
+                                                                NW                 55           -1   64055        317    327     359     398     400     424     —
+                                                                NW                 60           -1   64006        331    342     371     421     426     455     —
+                         Wall unit                              NW2T              60            -1   64062        376    397     437     481     486     511     —
+                         2 doors,                               NW                80            -1   64008        425    450     499     556     564     600     —
+                         2 shelves
+                                                                NW                90            -1   64009        446    470     514     591     603     643     —
+                                                                NW                100           -1   64010        466    496     545     624     634     682     —
+                         Wall unit, framed glass door           NWG               45            -1   64104        513    528     557     597     610     642     —
+                         1 door,                                NWG               50            -1   64105        534    547     580     620     636     671     —
+                         clear glass no. 01,
+                                                                NWG               60            -1   64106        573    588     625     675     696     733     —
+                         2 glass shelves,
+                         glass variants against surcharge:
+                         no. 02 / 39
+
+                         Wall unit, framed glass doors          NWG               90            -1   64109        867    889      952 1.029 1.061 1.127          —
+                         2 doors,                               NWG               100           -1   64110        905    933     1.000 1.085 1.118 1.187         —
+                         clear glass no. 01,
+                         2 glass shelves,
+                         glass variants against surcharge:
+                         no. 02 / 39
+
+                         Wall unit, segmented glass door        NWGS                45          -1   64434        342    366     377     398     409     421     —
+                         1 door,                                NWGS                50          -1   64435        357    374     387     415     428     442     —
+                         clear glass no. 01,
+                                                                NWGS                60          -1   64436        392    400     415     452     469     486     —
+                         2 glass shelves,
+                         glass variants against surcharge:
+                         no. 02 / 39
+
+                         Wall unit, segmented glass door        NWGS              90            -1   64440        551    580     603     653     676     700     —
+                         2 doors,                               NWGS              100           -1   64441        578    604     631     683     713     742     —
+                         clear glass no. 01,
+                         2 glass shelves,
+                         glass variants against surcharge:
+                         no. 02 / 39
+
+                         Wall unit, folding / lifting door      NWFL              50            -1   64345        661    680      699 739 759 779                —
+                         1 folding / lifting door,              NWFL              60            -1   64346        684    700      730 776 798 820                —
+                         2 original fronts,
+                                                                NWFL              80            -1   64348        753    782      827 903 930 957                —
+                         2 shelves
+                                                                NWFL              90            -1   64349        771    806      856 945 973 1.000              —
+                                                                NWFL              100           -1   64350        820    859      919 1.021 1.049 1.077          —
+                                                                NWFL              120           -1   64352        896    934     1.010 1.138 1.166 1.196         —
+
+                                                                                                                 0* mm with OBK-HF 83° / 110 mm with OBK-HF 104°
+                         Wall unit, folding / lifting door      NWFLG             50            -1   64355        846     866     889     933     945     958    —
+                         1 folding / lifting door,              NWFLG             60            -1   64356        889     903     929     979     996    1.010   —
+                         1 top original front,
+                                                                NWFLG             80            -1   64358        986    1.018   1.063   1.140   1.155   1.172   —
+                         1 bottom framed glass front,
+                         clear glass no. 01,                    NWFLG             90            -1   64359       1.025   1.055   1.102   1.196   1.212   1.227   —
+                         2 glass shelves,                       NWFLG             100           -1   64360       1.088   1.124   1.178   1.289   1.305   1.322   —
+                         glass variants against surcharge:      NWFLG             120           -1   64362       1.197   1.237   1.290   1.438   1.454   1.473   —
+                         no. 02 / 39
+                                                                                                                 0* mm with OBK-HF 83° / 110 mm with OBK-HF 104°
+
+
+
+
+Typen - EN                                You will find an explanation of the symbols at the front of the chapter index                                                      M 8.177

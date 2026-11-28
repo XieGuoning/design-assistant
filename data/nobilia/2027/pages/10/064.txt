@@ -1,0 +1,57 @@
+                Quick reference for equipment options for base units
+                Here you can find a quick reference for the most important equipment options and surcharges for this chapter.
+                For detailed descriptions and planning notes as well as additional options and special productions
+                please refer to chapter 2.2 “Equipment options, special productions”.
+
+
+                Surcharges nBOX                                                                                                 Abbreviation   Order no.-Nr.   Points
+XL Base units
+
+
+
+
+                Surcharge for glass sides on (internal) pull-outs with rectangular railing                                      MP-GLAS            7915         91
+
+                Surcharge for pull-out box on (internal) pull-outs                                                              MP-BOX             7905         70
+
+                Surcharge for mechanical opening support mechanism on drawers and pull-outs                                     MP-PTOSA           7962         113
+
+                Surcharge for design profile for (internal) drawers and (internal) pull-outs                                    MP-DPRO            7918         17
+
+                Surcharge for design covers for (internal) drawers and (internal) pull-outs                                     MP-DCOV            7923         40
+
+                Surcharge for design glass panel for internal pull-outs                                                         MP-DGBLEN          7925         72
+
+                Surcharge for design panel for internal drawers and internal pull-outs with pull-out box (MP-BOX)               MP-DBLEN           7935         51
+
+
+
+                Internal tablar shelves with locking slides for retrofitting in tall and base units                             ITAB-UH 60        39496         462
+
+                Safety bracket for freestanding base units                                                                      KIPPS              9943         62
+
+                Construction shelf for heat insulation, 16 mm thick                                                             KKB30             10311         42
+                                                                                                                                KKB40             10312         43
+                                                                                                                                KKB45             10313         44
+                                                                                                                                KKB50             10314         46
+                                                                                                                                KKB60             10315         47
+                                                                                                                                KKB80             10316         51
+                                                                                                                                KKB90             10317         52
+                                                                                                                                KKB100            10318         53
+                                                                                                                                KKB120            10319         59
+
+                Spacer shelf for induction hot plates                                                                           DBKI30            29310         119
+                                                                                                                                DBKI40            29312         123
+                                                                                                                                DBKI45            29314         129
+                                                                                                                                DBKI50            29315         135
+                                                                                                                                DBKI60            29236         137
+                                                                                                                                DBKI80            29238         144
+                                                                                                                                DBKI90            29239         157
+                                                                                                                                DBKI100           29270         166
+                                                                                                                                DBKI120           29322         182
+
+                Surcharge for lowered frame on hot plate units                                                                  MP-NIEZA           7996         97
+
+                Surcharge for full-height back panel on sink base units                                                         MP-SPUR            9292         14
+
+                Surcharge for waterproof base for sink units                                                                    MP-WPB             4745         94

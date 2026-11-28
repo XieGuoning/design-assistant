@@ -1,0 +1,97 @@
+Sink units                                                                 Abbreviation                        Points
+
+                                                                                                                           Price groups
+                                                                                                                1 2 3 4 5 6 7
+
+
+
+
+                                                                                     Width in cm
+
+
+
+
+                                                                                                   Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 70, 100, 150 or 200 mm
+
+                                                                           Sink units
+                           Sink base unit                          SPUD                40          31204        273    288    312      335      342    361    379
+                           1 internal panel,                       SPUD                45          31205        288    306    322      362      366    384    404
+                           1 continuous door
+                                                                   SPUD                50          31200        300    314    335      380      382    409    435
+                                                                   SPUD                60          31206        330    342    373      422      426    456    487
+
+
+
+                           Sink base unit                          SPU                 40           204         281    307    322      352      362    379    397
+                           1 fixed panel,                          SPU                 45           205         306    314    331      373      382    404    423
+                           1 door
+                                                                   SPU                 50           200         312    329    352      389      405    428    452
+                                                                   SPU                 60           206         334    362    381      435      450    476    504
+
+                           Sink base unit                          SPUST               60          20210        303    314    330      373      379    402    428
+                           for belfast sink,
+                           1 door,                                                                             For waste collectors up to a height of 416 mm.
+                           1 internal panel,
+                           special height: 576 mm
+
+                           Sink base unit                          SPUVS2A             40           280         308    325    337      374      3781   403    424
+                           1 fixed panel,                          SPUVS2A             45           281         321    334    360      389      3971   423    450
+                           1 pinned door,
+                                                                   SPUVS2A             50           282         331    359    377      417      4231   453    483
+                           Handle position: horizontal, centred
+                                                                   SPUVS2A             60           283         365    381    400      453      4691   503    534
+                                                                                                                                  1) ­Except ­Inline 526
+
+                                                                                                               Not possible with screw-on bar handle 315 and rail handle 900.
+                                                                                                               Can only be planned as a wall attachment for wall-side hinged
+                                                                                                               doors using fillers (min. 50 mm wide) otherwise hinge side must
+                                                                                                               be changed.
+                           Sink base unit                          SPUV2DA             40          32280        276    298    333      352      3771   389    401
+                           1 internal panel,                       SPUV2DA             45          32281        295    318    349      377      3981   414    429
+                           1 pinned door,
+                                                                   SPUV2DA             50          32282        314    334    364      398      4181   438    456
+                           Handle position: horizontal, centred
+                                                                   SPUV2DA             60          32283        350    372    388      443      4561   486    513
+                                                                                                                                  1) ­Except ­Inline 526
+
+                                                                                                               Not possible with screw-on bar handle 315 and rail handle 900.
+                                                                                                               Can only be planned as a wall attachment for wall-side hinged
+                                                                                                               doors using fillers (min. 50 mm wide) otherwise hinge side must
+                                                                                                               be changed.
+                           Sink base unit                          SPUD               80           31148        456    490    532      594      603    640    675
+                           2 internal panels,                      SPUD              90            31161        490    512    557      631      641    682    721
+                           2 continuous doors
+                                                                   SPUD              100           31160        514    547    597      676      690    735    780
+                                                                   SPUD              120           31165        564    604    656      758      774    829    884
+
+                                                                                                               For waste collector, observe door opening width and door hinge
+                                                                                                               side!
+                           Sink base unit                          SPU                80            148         481    515    557      620      641    677    713
+                           2 fixed panels,                         SPU               90             161         512    547    588      656      690    727    763
+                           2 doors
+                                                                   SPU               100            160         537    575    621      700      732    777    821
+                                                                   SPU               120            165         594    638    683      780      820    875    928
+
+                                                                                                               For waste collector, observe door opening width and door hinge
+                                                                                                               side!
+                           Sink base unit                          SPUST               90          20201        456    484    515      574      588    619    647
+                           for belfast sink,
+                           2 doors,                                                                            For waste collector, observe door opening width and door hinge
+                           1 internal panel,                                                                   side!
+                           special height: 576 mm
+                                                                                                               Not available with moisture protection shelf or waterproof mat.
+                           Sink base unit                          SPUS               90           22158        675    717    759      827      859     893 926
+                           1 drawer,                               SPUS              100           22150        695    753    794      874      908     946 986
+                           1 fixed panel,
+                                                                   SPUS              120           22157        757    811    863      955      992    1.042 1.092
+                           2 doors,
+                           RH hinge = fixed panel, right                                                       For waste collector, observe door opening width and door hinge
+                           LH hinge = fixed panel, left                                                        side!
+
+
+
+
+M 3.22                                       You will find an explanation of the symbols at the front of the chapter index                                           Typen - EN

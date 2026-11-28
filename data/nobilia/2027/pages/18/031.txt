@@ -1,0 +1,97 @@
+Base units for handle-less kitchen                                              Abbreviation                       Points
+                                                                                                                                     Price groups
+LINE N / LINE ONE
+
+
+                                                                                                                    1 2 3 4 5 6 7
+
+
+
+
+                                                                                         Width in cm
+
+
+
+
+                                                                                                       Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                                        Fillers / Panelling
+                           Angle filler                                NUPE                            51143        138    142    164    174     187    201     —
+                           front material, 55 x 55 mm,
+                           required floor space: 635 x 635 mm,                                                     Planning dimensions = required floor space + 15 mm distance
+                           planning dimensions: 650 x 650 mm                                                       to wall for protruding units.
+
+                           as above, however variable                  NUPE-V                          51144        164    169    187    199     216    230     —
+                           from 35 to 155 mm,
+                           required floor space: 615 - 735 mm,                                                     Bracket changes are not permitted.
+                           planning dimensions: 630 - 750 mm,
+                           1st dimension = left /
+                           2nd dimension = right
+
+                           Angle filler in divided appearance          NUPET-V                         53144        311    331    379    400     452    506     —
+                           front material,
+                           variable from 35 to 155 mm,                                                             Planning dimensions = required floor space + 15 mm distance
+                           required floor space: 615 - 735 mm,                                                     to wall for protruding units.
+                           planning dimensions: 630 - 750 mm,
+                                                                                                                   Bracket changes are not permitted.
+                           1st dimensions = left /
+                           2nd dimensions = right                                                                  Can only be planned in conjunction with 330 mm high pull-outs.
+
+                           Angle filler in divided appearance          LUPET-V                         52178        171    181    216    239     254    265     —
+                           front material,
+                           variable from 35 to 155 mm,                                                             Planning dimensions = required floor space + 15 mm distance
+                           required floor space: 615 - 735 mm,                                                     to wall for protruding units.
+                           planning dimensions: 630 - 750 mm,
+                                                                                                                   Bracket changes are not permitted.
+                           1st dimensions = left /
+                           2nd dimensions = right
+
+                           Surcharge for recessed fillers              MP-GS                           9300         26,2   26,2   26,2   26,2    26,2   26,2   26,2
+                           on fillers and half corner units,
+                           side panel made of carcase material,
+                           in carcase height incl. 2 plinth feet for
+                           on-site assembly,
+                           carcase depth: 561 mm
+
+
+                           Surcharge for use as centre filler          MP-MP                           4743         31     31     31     31      31     31     31
+                           3 edges profiled on front fillers,
+                           1 cut edge,
+                           minimum width: 65 mm
+
+
+
+                           Front filler                                NUPD                20          51116        106    107    124    135     141    148     —
+                           front material,
+                           width: 200 mm                                                                           Possible to adapt on site to minimum size of 30 mm.
+                                                                                                                   Please indicate LH or RH hinge!
+
+
+
+                           Front filler in divided appearance          NUPDT               20          52116        201    216    243    272     285    297     —
+                           front material,
+                           width: 200 mm                                                                           Possible to adapt on site to minimum size of 30 mm.
+                                                                                                                   Please indicate LH or RH hinge!
+                                                                                                                   Can only be planned in conjunction with 330 mm high pull-outs.
+
+                           Front filler in divided appearance          LUPDT               20          52117        151    171    187    215     219    246     —
+                           front material,
+                           width: 200 mm                                                                           Possible to adapt on site to minimum size of 30 mm.
+                                                                                                                   Please indicate LH or RH hinge!
+                                                                                                                   Can only be planned in conjunction with 357 mm high pull-outs
+                                                                                                                   (with PTOSA).
+                           Frame element for island designs            NURTI               30          51593        228    245    262    281     289    297     —
+                           1 door,                                     NURTI               40          51594        240    264    282    313     326    337     —
+                           1 shelf,
+                                                                       NURTI               45          51597        253    270    295    327     338    350     —
+                           1 back panel,
+                           depth: 202 mm                               NURTI               50          51595        263    281    310    335     355    374     —
+                                                                       NURTI               60          51596        280    300    327    371     386    403     —
+
+
+
+
+Typen - EN                                   You will find an explanation of the symbols at the front of the chapter index                                                   M 8.29

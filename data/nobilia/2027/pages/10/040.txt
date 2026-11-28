@@ -1,0 +1,84 @@
+Base units                                                                Abbreviation                               Points
+
+                                                                                                                                 Price groups
+                                                                                                                      1 2 3 4 5 6 7
+
+
+
+
+                                                                                    Width in cm
+
+
+
+
+                                                                                                         Order-no.
+Side depth: 561 mm
+Carcase height: 720 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                          Base units for shelf insert Case
+                           Shelf insert Case                      CE                 30           -29T   65818        347    347    347    347    347    347    347
+                           for 461/561 mm side depth,             CE                40            -29T   65819        369    369    369    369    369    369    369
+                           usable depth: 401 mm
+                                                                  CE                45            -29T   65820        380    380    380    380    380    380    380
+                           Available colours:                     CE                50            -29T   65821        401    401    401    401    401    401    401
+                           No. 097 Havana oak reproduction        CE                60            -29T   65822        423    423    423    423    423    423    423
+                           No. 198 Sierra oak reproduction        CE                80            -29T   65823        484    484    484    484    484    484    484
+                           No. 354 Concrete Slate Grey
+                           reproduction                           CE                90            -29T   65824        505    505    505    505    505    505    505
+                           No. 399 Milano walnut reproduction     CE                100           -29T   65825        530    530    530    530    530    530    530
+                                                                  CE                120           -29T   65826        584    584    584    584    584    584    584
+
+                                                                                                                     Case shelf insert with usable depth 401 mm can be inserted up
+                                                                                                                     to a carcase depth of 461 mm.
+                                                                                                                     For carcase depth < 461 mm, the shelf insert CE*-29 must be
+                                                                                                                     ordered with utilisable depth 290 mm.
+                           Pull-out unit for                      USAC               30                  22105        567 571 583 591 597 615 622
+                           shelf insert Case                      USAC              40                   22107        595 600 614 623 626 629 662
+                           Shelf insert height: 285 mm,
+                                                                  USAC              45                   22108        614 619 632 645 649 658 685
+                           1 drawer,
+                           1 pull-out                             USAC              50                   22110        625 632 644 655 661 674 704
+                                                                  USAC              60                   22115        663 666 684 695 700 726 753
+                                                                  USAC              80                   22116        815 817 846 862 866 904 935
+                                                                  USAC              90                   22117        861 863 889 909 917 956 993
+                                                                  USAC              100                  22120        897 901 930 953 967 1.007 1.046
+                                                                  USAC              120                  22121       1.000 1.002 1.038 1.076 1.092 1.137 1.180
+
+                                                                                                                     Shelf insert Case CE*-29T is required and must be included
+                                                                                                                     in the order.
+                           Shelf insert Case                      CE                 30           -36T   65827        362    362    362    362    362    362    362
+                           for 461/561 mm side depth,             CE                40            -36T   65828        385    385    385    385    385    385    385
+                           usable depth: 401 mm
+                                                                  CE                45            -36T   65829        408    408    408    408    408    408    408
+                           Available colours:                     CE                50            -36T   65830        421    421    421    421    421    421    421
+                           No. 097 Havana oak reproduction        CE                60            -36T   65831        445    445    445    445    445    445    445
+                           No. 198 Sierra oak reproduction        CE                80            -36T   65832        507    507    507    507    507    507    507
+                           No. 354 Concrete Slate Grey
+                           reproduction                           CE                90            -36T   65833        534    534    534    534    534    534    534
+                           No. 399 Milano walnut reproduction     CE                100           -36T   65834        567    567    567    567    567    567    567
+                                                                  CE                120           -36T   65835        615    615    615    615    615    615    615
+
+                                                                                                                     Case shelf insert with usable depth 401 mm can be inserted up
+                                                                                                                     to a carcase depth of 461 mm.
+                                                                                                                     For carcase depth < 461 mm, the shelf insert CE*-36 must be
+                                                                                                                     ordered with utilisable depth 290 mm.
+                           Pull-out unit for                      UAC                30                  21057        397    400    408    414    424    429    433
+                           shelf insert Case                      UAC               40                   21058        422    425    433    445    450    462    474
+                           Shelf insert height: 357 mm,
+                                                                  UAC               45                   21059        437    444    450    462    467    482    495
+                           1 pull-out
+                                                                  UAC               50                   21060        453    456    469    485    487    500    517
+                                                                  UAC               60                   21061        473    476    490    503    504    526    547
+                                                                  UAC               80                   21062        609    616    636    658    659    684    709
+                                                                  UAC               90                   21063        639    646    672    691    693    721    751
+                                                                  UAC               100                  21064        676    685    712    733    743    773    802
+                                                                  UAC               120                  21065        764    772    805    839    856    885    913
+
+                                                                                                                     Shelf insert Case CE*-36T is required and must be included
+                                                                                                                     in the order.
+
+
+
+
+M 3.8                                       You will find an explanation of the symbols at the front of the chapter index                                              Typen - EN

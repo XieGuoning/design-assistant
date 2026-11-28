@@ -1,0 +1,102 @@
+Base units in XL height                                                         Abbreviation                            Points
+                                                                                                                                          Price groups
+for handle-less kitchen LINE N / LINE ONE
+
+
+                                                                                                                         1 2 3 4 5 6 7
+
+
+
+
+                                                                                         Width in cm
+
+
+
+
+                                                                                                            Order-no.
+Side depth: 561 mm
+Carcase height: 792 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+
+                                                             Fillers / Panelling in XL height
+                           XL Angle filler                             NUPE                            -X   57143        146    148    174    182     200    220     —
+                           front material, 55 x 55 mm,
+                           required floor space: 635 x 635 mm,                                                          Planning dimensions = required floor space + 15 mm distance
+                           planning dimensions: 650 x 650 mm                                                            to wall for protruding units.
+
+                           as above, however variable                  NUPE-V                          -X   57151        170    174    196    208     231    255     —
+                           from 35 to 155 mm,
+                           required floor space: 615 - 735 mm,
+                           planning dimensions: 630 - 750 mm,
+                           1st dimension = left /
+                           2nd dimension = right
+
+                           XL Angle filler in                          NUPET-V                         -X   57177        318    334    384    415     469    524     —
+                           divided appearance, variable
+                           front material,                                                                              Planning dimensions = required floor space + 15 mm distance
+                           variable from 35 to 155 mm,                                                                  to wall for protruding units.
+                           required floor space: 615 - 735 mm,
+                                                                                                                        Bracket changes are not permitted.
+                           planning dimensions: 630 - 750 mm,
+                           1st dimensions = left /                                                                      Use only in conjunction with 402 mm high bottom pull-outs.
+                           2nd dimensions = right
+
+                           XL Angle filler in                          LUPET-V-X                            57178        178    187    226    260     264    281     —
+                           divided appearance, variable
+                           front material,                                                                              Planning dimensions = required floor space + 15 mm distance
+                           variable from 35 to 155 mm,                                                                  to wall for protruding units.
+                           required floor space: 615 - 735 mm,
+                                                                                                                        Bracket changes are not permitted.
+                           planning dimensions: 630 - 750 mm,
+                           1st dimensions = left /
+                           2nd dimensions = right
+
+                           Surcharge for recessed fillers              MP-GS                                9300         26,2   26,2   26,2   26,2    26,2   26,2   26,2
+                           on fillers and half corner units,
+                           side panel made of carcase material,
+                           in carcase height incl. 2 plinth feet for
+                           on-site assembly,
+                           carcase depth: 561 mm
+
+
+                           Surcharge for use as centre filler          MP-MP                                4743         31     31     31      31     31     31     31
+                           3 edges profiled on front fillers,
+                           1 cut edge,
+                           minimum width: 65 mm
+
+
+
+                           XL Front filler                             NUPD                20          -X   57116        108    113    142    150     159    170     —
+                           front material,
+                           width: 200 mm                                                                                Possible to adapt on site to minimum size of 30 mm.
+                                                                                                                        Please indicate LH or RH hinge!
+
+
+
+
+                           XL Front filler                             NUPDT               20          -X   57230        213    222    260    289     300    312     —
+                           in divided appearance
+                           front material,                                                                              Possible to adapt on site to minimum size of 30 mm.
+                           width: 200 mm
+                                                                                                                        Please indicate LH or RH hinge!
+                                                                                                                        Use only in conjunction with 402 mm high bottom pull-outs.
+
+
+                           XL Front filler                             LUPDT               20          -X   57117        169    184    196    219     228    257     —
+                           in divided appearance
+                           front material,                                                                              Possible to adapt on site to minimum size of 30 mm.
+                           width: 200 mm
+                                                                                                                        Please indicate LH or RH hinge!
+                                                                                                                        Use only in conjunction with 429 mm high bottom pull-outs.
+
+
+                           XL Frame element for island                 NURTI               30          -X   58593        231    248    263    285     293    300     —
+                           designs                                     NURTI               40          -X   58594        245    268    285    318     332    346     —
+                           1 door,
+                                                                       NURTI               45          -X   58597        258    275    297    333     347    360     —
+                           2 shelves,
+                           1 back panel,                               NURTI               50          -X   58595        268    286    312    342     361    380     —
+                           depth: 202 mm                               NURTI               60          -X   58596        284    305    329    378     397    416     —
+
+
+Typen - EN                                   You will find an explanation of the symbols at the front of the chapter index                                                        M 8.49

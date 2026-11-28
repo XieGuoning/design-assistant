@@ -1,0 +1,100 @@
+Sink base units in XL height                                                Abbreviation                             Points
+
+                                                                                                                                  Price groups
+                                                                                                                      1 2 3 4 5 6 7
+
+
+
+
+                                                                                      Width in cm
+
+
+
+
+                                                                                                         Order-no.
+Side depth: 561 mm
+Carcase height: 792 mm
+Plinth height 70, 100, 150 or 200 mm
+                           XL Sink base unit                        SPUV2DA             40          -X   37280        292    312     348      374      3941   414     424
+                           1 internal panel,                        SPUV2DA             45          -X   37281        308    331     366      396      4181   441     455
+                           1 pinned door,
+                                                                    SPUV2DA             50          -X   37282        339    357     388      429      4501   472     492
+                           Handle position: horizontal, centred
+                                                                    SPUV2DA             60          -X   37283        372    393     417      471      4971   524     551
+                                                                                                                                         1) ­Except ­Inline 526
+
+                                                                                                                     Not possible with screw-on bar handle 315 and rail handle 900.
+                                                                                                                     Can only be planned as a wall attachment for wall-side hinged
+                                                                                                                     doors using fillers (min. 50 mm wide) otherwise hinge side must
+                                                                                                                     be changed.
+                           XL Sink base unit                        SPUD               80           -X   37148        483    509     560      625      642    680     716
+                           2 internal panels,                       SPUD              90            -X   37161        509    539     588      668      677    726     772
+                           2 continuous doors
+                                                                    SPUD              100           -X   37160        544    573     625      715      728    778     829
+                                                                    SPUD              120           -X   37165        597    638     694      806      821    884     945
+
+                                                                                                                     For waste collector, observe door opening width and door hinge
+                                                                                                                     side!
+                           XL Sink base unit                        SPU                80           -X   33148        500    543     588      654      677    716     755
+                           2 fixed panels,                          SPU               90            -X   33161        537    571     618      697      726    768     811
+                           2 doors
+                                                                    SPU               100           -X   33160        561    602     653      739      773    823     872
+                                                                    SPU               120           -X   33165        621    664     717      827      867    928     989
+
+                                                                                                                     For waste collector, observe door opening width and door hinge
+                                                                                                                     side!
+                           XL Sink base unit                        SPUST               90          -X   35201        476    511     549      610      625    662     697
+                           for belfast sink,
+                           2 doors,                                                                                  For waste collector, observe door opening width and door hinge
+                           1 internal panel,                                                                         side!
+                           special height: 648 mm
+                                                                                                                     Not available with moisture protection shelf or waterproof mat.
+                           XL Sink base unit                        SPUS               90           -X   37158        697    743     787      867 895 935 974
+                           1 drawer,                                SPUS              100           -X   37150        721    776     826      915 945 992 1.037
+                           1 fixed panel,
+                                                                    SPUS              120           -X   37157        784    841     895     1.001 1.040 1.097 1.152
+                           2 doors,
+                           RH hinge = fixed panel, right                                                             For waste collector, observe door opening width and door hinge
+                           LH hinge = fixed panel, left                                                              side!
+                           XL Sink base unit                       SPUAD                40          -X   37193        272    290     319      350      351    375     398
+                           1 internal panel,                       SPUAD                45          -X   37197        289    310     331      372      379    401     421
+                           1 continuous front with centred handle,
+                                                                   SPUAD                50          -X   37198        307    322     346      397      401    426     452
+                           without pull-out rails and drill holes
+                                                                   SPUAD                60          -X   37199        334    351     382      433      448    480     508
+
+                                                                                                                     For installation of Syncro or existing waste system,
+                                                                                                                     refer to accessory list, chapter 1.
+                           XL Sink base unit                        SPUA                40          -X   33193        288    312     333      366      373    396     417
+                           1 fixed panel,                           SPUA                45          -X   33197        312    325     344      384      404    423     445
+                           1 front with centred handle,
+                                                                    SPUA                50          -X   33198        321    336     364      409      422    449     474
+                           without pull-out rails and drill holes
+                                                                    SPUA                60          -X   33199        349    372     400      452      473    503     530
+
+                                                                                                                     For installation of Syncro or existing waste system,
+                                                                                                                     refer to accessory list, chapter 1.
+                           XL Sink base unit                        SPUSTA              60          -X   35213        307    324     339      387      397    424     448
+                           for belfast sink,
+                           1 internal panel,                                                                         For installing Syncro or existing waste systems, s. list of
+                           1 front with centred handle,                                                              accessories, chapter 1.
+                           without pull-out rails and holes,
+                                                                                                                     For waste collectors up to a height of 488 mm.
+                           special height: 648 mm
+
+                           XL Sink base unit                        SPUSTA-BW           60          -X   35214        488    509     520      560      569    600     625
+                           for on site recycling container
+                           systems                                                                                   For waste collectors up to a height of 438 mm.
+                           for belfast sink,
+                                                                                                                     Not available with moisture protection shelf or waterproof mat.
+                           1 internal panel,
+                           1 pull-out, 500 mm deep,
+                           special height: 648 mm
+
+                           as above, however,                       SPUSTAK-BW          60          -X   35217        488    509     520      560      569    600     625
+                           1 pull-out, 400 mm deep
+
+
+
+
+M 3.48                                        You will find an explanation of the symbols at the front of the chapter index                                                  Typen - EN

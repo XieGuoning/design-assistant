@@ -1,0 +1,101 @@
+Base units in XL height                                                     Abbreviation                            Points
+                                                                                                                                        Price groups
+for handle-less kitchen LINE N / LINE ONE
+
+
+                                                                                                                     1 2 3 4 5 6 7
+
+
+
+
+                                                                                     Width in cm
+
+
+
+
+                                                                                                        Order-no.
+Side depth: 561 mm
+Carcase height: 792 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+                           XL Pull-out unit                        LU2A               30           -X   55630        740     781 795 806              819      831    —
+                           1 pull-out,                             LU2A              40            -X   55631        773     816 838 868              881      894    —
+                           1 pull-out with opening support
+                                                                   LU2A              45            -X   55632        796     840 864 896              912      928    —
+                           mechanism
+                                                                   LU2A              50            -X   55633        823     869 891 932              949      964    —
+                                                                   LU2A              60            -X   55634        857     905 933 985             1.005    1.025   —
+                                                                   LU2A              80            -X   55635       1.057   1.123 1.174 1.245        1.267    1.284   —
+                                                                   LU2A              90            -X   55636       1.109   1.173 1.228 1.310        1.334    1.353   —
+                                                                   LU2A              100           -X   55637       1.176   1.247 1.311 1.387        1.424    1.454   —
+                                                                   LU2A              120           -X   55638       1.295   1.363 1.432 1.533        1.574    1.608   —
+                           XL Pull-out unit                        NUI2A              30           -X   56541        845     889 903 906              916      927    —
+                           1 drawer with pull-out panel,           NUI2A             40            -X   56542        890     938 959 986              995     1.003   —
+                           1 internal drawer,
+                                                                   NUI2A             45            -X   56543        919     967 990 1.015           1.029    1.043   —
+                           1 pull-out
+                                                                   NUI2A             50            -X   56545        951     999 1.021 1.060         1.074    1.088   —
+                                                                   NUI2A             60            -X   56546       1.000   1.049 1.078 1.131        1.152    1.173   —
+                                                                   NUI2A             80            -X   56548       1.258   1.322 1.371 1.444        1.460    1.476   —
+                                                                   NUI2A             90            -X   56549       1.322   1.383 1.438 1.523        1.540    1.558   —
+                                                                   NUI2A             100           -X   56550       1.414   1.486 1.537 1.610        1.645    1.678   —
+                                                                   NUI2A             120           -X   56563       1.567   1.633 1.696 1.789        1.827    1.866   —
+                           XL Pull-out unit                        LUI2A              30           -X   55664        934     978 993 997             1.006    1.018   —
+                           1 drawer with pull-out panel,           LUI2A             40            -X   55665        971    1.020 1.041 1.069        1.077    1.087   —
+                           1 internal drawer,
+                                                                   LUI2A             45            -X   55666        996    1.044 1.068 1.094        1.108    1.122   —
+                           1 pull-out with opening support
+                           mechanism                               LUI2A             50            -X   55667       1.023   1.071 1.095 1.134        1.150    1.164   —
+                                                                   LUI2A             60            -X   55668       1.064   1.114 1.144 1.199        1.220    1.241   —
+                                                                   LUI2A             80            -X   55669       1.306   1.371 1.421 1.495        1.515    1.530   —
+                                                                   LUI2A             90            -X   55670       1.361   1.424 1.480 1.567        1.588    1.604   —
+                                                                   LUI2A             100           -X   55671       1.446   1.517 1.573 1.647        1.686    1.718   —
+                                                                   LUI2A             120           -X   55672       1.583   1.649 1.715 1.810        1.853    1.890   —
+                           XL End of run pull-out unit Curve       NU2AAC             45           -X   55506         —       — 1.1751 1.2032          —        —     —
+                           2 pull-outs,                            NU2AAC            60            -X   55507         —       — 1.2621 1.2952          —        —     —
+                           hinge side = enclosed front end
+                                                                   NU2AAC            90            -X   55508         —       — 1.6541 1.7312          —        —     —
+                                                                                                                              1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+
+                                                                                                                    Please indicate LH or RH hinge!
+                           XL End of run pull-out unit Curve       LU2AAC              45          -X   55641        —        —     1.0001 1.0552      —        —     —
+                           1 pull-out,                             LU2AAC              60          -X   55642        —        —     1.0591 1.1352      —        —     —
+                           1 pull-out with opening support
+                                                                   LU2AAC              90          -X   55643        —        —     1.4001 1.4952      —        —     —
+                           mechanism,
+                           hinge side = enclosed front end                                                                    1) ­Only ­Senso 357 2) ­Only ­Easytouch 945
+
+                                                                                                                    Please indicate LH or RH hinge!
+                           XL Pull-out unit                        NUAIAI              30          -X   55013        907     915     937     941      957      972    —
+                           1 pull-out,                             NUAIAI              40          -X   55016        956     973     990    1.023    1.039    1.054   —
+                           1 internal drawer,
+                                                                   NUAIAI              45          -X   55017        985    1.000   1.027   1.050    1.070    1.088   —
+                           1 internal pull-out
+                                                                   NUAIAI              50          -X   55026       1.009   1.029   1.049   1.088    1.110    1.131   —
+                                                                   NUAIAI              60          -X   55061       1.056   1.079   1.105   1.149    1.174    1.198   —
+                           XL Base unit                            NUI2AI              40          -X   57011       1.032   1.049   1.073   1.111    1.121    1.134   —
+                           1 door,                                 NUI2AI              45          -X   57015       1.073   1.088   1.117   1.149    1.164    1.181   —
+                           1 internal drawer,
+                                                                   NUI2AI              50          -X   57033       1.098   1.119   1.144   1.189    1.205    1.221   —
+                           2 internal pull-outs
+                                                                   NUI2AI              60          -X   57049       1.164   1.185   1.213   1.265    1.285    1.302   —
+
+                           XL Base unit with waste                 NUASL-EC            45          -X   56471       1.248 1.262 1.298 1.327 1.341 1.357               —
+                           separation system Euro-Cargo            NUASL-EC            50          -X   56472       1.285 1.306 1.334 1.380 1.395 1.409               —
+                           1 front,
+                                                                   NUASL-EC            60          -X   56473       1.395 1.414 1.443 1.490 1.513 1.535               —
+                           waste separation system
+                           Euro-Cargo,                                                                              Built-in sinks are not possible.
+                           with cushioned self-closing
+                           mechanism,                                                                               Detail illustration refer to pg. M 0.22.
+                           system lid made of metal,
+                           450 / 500 mm width:
+                           2 x 35 litres,
+                           container height: 526 mm,
+                           600 mm width:
+                           2 x 35 / 2 x 10 litres,
+                           container height: 526 / 351 mm
+
+
+
+
+M 8.36                                       You will find an explanation of the symbols at the front of the chapter index                                                  Typen - EN

@@ -1,0 +1,82 @@
+Wall units 576 mm high                                                    Abbreviation                             Points
+
+                                                                                                                                Price groups
+                                                                                                                    1 2 3 4 5 6 7
+Side depth: 350 mm
+
+
+
+
+                                                                                   Width in cm
+
+
+
+
+                                                                                                       Order-no.
+Carcase height: 576 mm
+
+
+                         Wall unit, diagonal                     WDIA                25          -58   26058        315    326     344        359      3621   367   374
+                         1 full-length door,                                                                                             1) ­Except ­Inline 526
+                         1 shelf
+                         side depth: 339 / 171 mm,                                                                 To be planned at end of run!
+                         planning dimensions: 350 / 168 mm
+                                                                                                                   In the Cascada 684 and Nordic 497 program, cottage style
+                                                                                                                   open shelf end units or pilasters may not be planned as the
+                                                                                                                   adjacent unit.
+                                                                                                                   An opening angle limiter OWBDIA85* is included for plans with
+                                                                                                                   a cottage style open shelf end unit or a pilaster in the program
+                                                                                                                   Sylt 706 as well as an upright at end of run.
+                                                                                                                   Handleless versions are not possible.
+                                                                                                                   Not possible with bar handle 240 / 430 and screw-on bar handle
+                                                                                                                   315 and handle profile 316.
+
+
+                                                                   Open shelf units
+                         Open shelf wall unit                    WR                  15          -58   26071        371    371     371        371      371    371   371
+                         1 fixed shelf,                          WR                  20          -58   26072        377    377     377        377      377    377   377
+                         side depth: 371 mm
+                                                                 WR                  30          -58   26073        405    405     405        405      405    405   405
+                                                                 WR                  40          -58   26074        438    438     438        438      438    438   438
+                                                                 WR                  45          -58   26077        448    448     448        448      448    448   448
+                                                                 WR                  50          -58   26075        482    482     482        482      482    482   482
+                                                                 WR                  60          -58   26076        495    495     495        495      495    495   495
+                         Surcharge for shelf units               MP-REB                                7907         143    143     143        143      143    143   143
+                         with adjustable shelves
+                         or design shelves Taro                                                                    Not available for open shelf end units, bottle rack units and
+                         3 drill holes in grid spacing of                                                          open shelf corner units.
+                         32 mm
+                                                                                                                   Not possible in conjunction with surcharge for shelves with
+                                                                                                                   LED lighting MP-RLA (7984).
+                                                                                                                   Surcharge per unit.
+                         Surcharge for shelf                     MP-RLA                                7984         165    165     165        165      165    165   165
+                         with LED light design
+                         Detailed descriptions can be found in                                                     Available for all base unit, tall unit and wall unit shelves
+                         chap. 2.2 „Equipment options and                                                          (UR*/HR*/WR*/UFKR*51), except end shelves and base
+                         Special productions“.                                                                     units as bottle rack.
+
+                         Wall unit as bottle rack                WRF                 15          -58   25235        416    416     416        416      416    416   416
+                         3 fixed shelves,
+                         side depth: 371 mm
+
+
+
+                         Bevelled shelf unit                     WFR                 20          -58   60862        587     —       —         688       —     —     —
+                         1 glass shelf,                          WFR                 30          -58   60863        607     —       —         733       —     —     —
+                         side depth: 371 mm
+                                                                 WFR                 40          -58   60864        632     —       —         781       —     —     —
+                         Available in all carcase colours        WFR                 45          -58   60867        653     —       —         815       —     —     —
+                         (PG 1) and all front colours from the   WFR                 50          -58   60865        666     —       —         840       —     —     —
+                         Easytouch 945 range (PG 4).             WFR                 60          -58   60866        694     —       —         892       —     —     —
+                         Open shelf end wall unit,               WRA                 18          -58   21707        415    415     415        415      415    415   415
+                         chamfered
+                         1 fixed shelf,                                                                            Open shelf end wall unit cannot stand alone, but must be bolted
+                         side depth: 371 mm,                                                                       to adjacent units.
+                         width: 182 mm
+
+                         width: 322 mm                           WRA                 32          -58   21722        437    437     437        437      437    437   437
+
+
+
+
+Typen - EN                                 You will find an explanation of the symbols at the front of the chapter index                                                           M 7.7

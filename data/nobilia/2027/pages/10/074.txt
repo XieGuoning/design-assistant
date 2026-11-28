@@ -1,0 +1,93 @@
+Base units in XL height                                                   Abbreviation                            Points
+
+                                                                                                                              Price groups
+                                                                                                                   1 2 3 4 5 6 7
+
+
+
+
+                                                                                   Width in cm
+
+
+
+
+                                                                                                      Order-no.
+Side depth: 561 mm
+Carcase height: 792 mm
+Plinth height 20, 70, 100, 150 or 200 mm
+                           XL Corner base unit                    UEBD            90-40          -X   37091       1.105   1.154   1.203   1.268    1.271   1.308   1.343
+                           1 drawer,                              UEBD            90-45          -X   37097       1.110   1.156   1.212   1.277    1.279   1.322   1.362
+                           1 door,
+                                                                  UEBD            100-50         -X   37098       1.161   1.209   1.267   1.336    1.342   1.384   1.427
+                           2 wooden carousel shelves with metal
+                           railing,                               UEBD            100-60         -X   37100       1.172   1.220   1.279   1.354    1.357   1.411   1.465
+                           1 angle filler
+                           Carcase widths: 900, 1000 mm                                                           Cannot be planned with 461 mm side depth!
+                           Planning dimensions (variable):
+                           650 (630 - 750) x ...
+                           *90-40-X:...1050 (1030 - 1150) mm
+                           *90-45-X:...1100 (1080 - 1200) mm
+                           *100-50-X:...1150 (1130 - 1250) mm
+                           *100-60-X:...1250 (1230 - 1350) mm
+
+                           XL Corner unit with                    UEDSA           90-45          -X   37190       1.818 1.855 1.911 1.966 1.973 2.018 2.063
+                           swivel pull-out                        UEDSA           100-50         -X   37191       1.826 1.857 1.919 1.986 1.989 2.033 2.076
+                           1 continuous door,
+                                                                  UEDSA           100-60         -X   37192       1.831 1.864 1.928 1.997 2.001 2.054 2.107
+                           2 wooden swivel tablars with metal
+                           railing, height adjustable,                                                            Do not plan protruded designs directly adjacent.
+                           1 angle filler
+                           Carcase widths: 900, 1000 mm                                                           Cannot be planned with 461 mm side depth!
+                           Planning dimensions (variable):
+                           650 (630 - 750) x ...
+                           *90-45-X:...1100 (1080 - 1200) mm
+                           *100-50-X:...1150 (1130 - 1250) mm
+                           *100-60-X:...1250 (1230 - 1350) mm
+
+                           XL Corner unit with                    UESAV            90-45         -X   36190       1.833 1.887 1.955 1.989 2.0101 2.079 2.147
+                           swivel pull-out                        UESAV           100-50         -X   36191       1.843 1.891 1.960 2.006 2.0281 2.094 2.162
+                           1 pinned door,
+                                                                  UESAV           100-60         -X   36192       1.846 1.898 1.974 2.018 2.0401 2.116 2.190
+                           2 wooden swivel tablars with metal
+                           railing, height adjustable,                                                                                1) ­Except ­Inline 526
+                           1 angle filler
+                           Carcase widths: 900, 1000 mm                                                           Do not plan protruded designs directly adjacent.
+                           Planning dimensions (variable):                                                        Cannot be planned with 461 mm side depth!
+                           650 (630 - 750) x ...
+                           *90-45-X:...1100 (1080 - 1200) mm
+                           *100-50-X:...1150 (1130 - 1250) mm
+                           *100-60-X:...1250 (1230 - 1350) mm
+
+                           XL Corner unit with                    UEVA             90-45         -X   38190       1.833 1.887 1.955 1.989 2.0421 2.094 2.147
+                           swivel pull-out                        UEVA            100-50         -X   38191       1.843 1.891 1.960 2.006 2.0551 2.106 2.162
+                           1 pinned door with centred handle,
+                                                                  UEVA            100-60         -X   38192       1.846 1.898 1.974 2.018 2.0731 2.129 2.190
+                           2 wooden swivel tablars with metal
+                           railing, height adjustable                                                                                 1) ­Except ­Inline 526
+                           1 angle filler in door design
+                           Carcase widths: 900, 1000 mm                                                           Do not plan protruded designs directly adjacent.
+                           Planning dimensions (variable):                                                        Not available for railing handle 900 and bar handles 240 / 430.
+                           650 (630 - 750) x ...
+                           *90-45-X:...1100 (1080 - 1200) mm                                                      Cannot be planned with 461 mm side depth!
+                           *100-50-X:...1150 (1130 - 1250) mm
+                           *100-60-X:...1250 (1230 - 1350) mm
+
+                           XL Corner unit with                    UESA            90-45          -X   37211       2.027 2.073 2.126 2.192 2.208 2.243 2.277
+                           swivel pull-out                        UESA            100-50         -X   37212       2.035 2.088 2.143 2.213 2.222 2.262 2.301
+                           1 drawer,
+                                                                  UESA            100-60         -X   37213       2.046 2.095 2.155 2.229 2.237 2.286 2.333
+                           1 door,
+                           2 wooden swivel tablars with metal                                                     Do not plan protruded designs directly adjacent.
+                           railing, height adjustable,
+                           1 angle filler                                                                         Cannot be planned with 461 mm side depth!
+                           Carcase widths: 900, 1000 mm
+                           Planning dimensions (variable):
+                           650 (630 - 750) x ...
+                           *90-45-X:...1100 (1080 - 1200) mm
+                           *100-50-X:...1150 (1130 - 1250) mm
+                           *100-60-X:...1250 (1230 - 1350) mm
+
+
+
+
+M 3.38                                     You will find an explanation of the symbols at the front of the chapter index                                                   Typen - EN

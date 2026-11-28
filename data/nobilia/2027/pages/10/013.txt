@@ -1,0 +1,84 @@
+Equipment options and surcharges                                                                          Abbreviation
+
+
+
+
+                                                                                                                Length in cm
+
+
+
+
+                                                                                                                               Order-no.
+
+
+                                                                                                                                           Points
+                                     Equipment options for base units
+                            Construction shelf for heat insulation, 16 mm thick                     KKB            30          10311        42
+                            for base units to be used as a hotplate, also in conjunction with a     KKB            40          10312        43
+                            drawer, installation beneath the traverse, incl. connection screws
+                                                                                                    KKB            45          10313        44
+                            For planning hot plates across several base units, adjacent units       KKB            50          10314        46
+                            with a width of 150 and 200 mm can be planned without a heat
+                                                                                                    KKB            60          10315        47
+                            protection panel, as long as the central hot plate unit has a minimum
+                            width of 500 mm and is equipped with the respective heat protection     KKB            80          10316        51
+                            panel.                                                                  KKB            90          10317        52
+                            For instructions on planning independent hot plates refer to chapter    KKB           100          10318        53
+                            on planning instructions.                                               KKB           120          10319        59
+
+                            Spacer shelf for induction hot plates                                   DBKI           30          29310       119
+                            required for base units to be used as hot plate when planning a         DBKI           40          29312       123
+                            drawer directly beneath the appliance,
+                                                                                                    DBKI           45          29314       129
+                            incl. connection screws
+                                                                                                    DBKI           50          29315       135
+                            For instructions on planning independent hot plates refer to chapter
+                                                                                                    DBKI           60          29236       137
+                            on planning instructions.
+                                                                                                    DBKI           80          29238       144
+                            For planning hot plates across several base units, adjacent units
+                                                                                                    DBKI           90          29239       157
+                            with a width of 150 and 200 mm can be planned without a heat
+                            protection panel, as long as the central hot plate unit has a minimum   DBKI          100          29270       166
+                            width of 500 mm and is equipped with the respective heat protection     DBKI          120          29322       182
+                            panel.
+
+                            Surcharge for lowered frame on hot plate units                          MP-NIEZA                   7996         97
+                            required for hot plate unit designs with drawers beneath hot plates.
+                            Available area for the hot plate
+                            between top edge of unit and drawer:
+                            low frame: 61 mm
+                            standard frame: 35 mm
+                            For worktops with a height lower than 38 mm, the lowered frame is
+                            automatically confirmed and supplied with the order - and invoiced.
+                            Matching cutlery tray: Module insert Depot 10026 MED.
+                            Not possible together with design profile MP-DPRO and
+                            design cover MP-DCOV.
+                            Width reductions BKSA are not possible.
+
+                            Safety bracket for freestanding base units                              KIPPS                      9943         62
+                            consisting of:
+                            2 safety brackets (metal), 1 polymer adhesive,
+                            fastening material and assembly manual
+                            Up to 1800 mm width requires 2 safety brackets.
+                            2 extra safety brackets are required for every additional started
+                            running metre.
+
+
+
+                            Bag of fittings for solutions protruding by 50 mm                       DISTH50                    99016       7,2
+                            consisting of:
+                            2 x spacer brackets as spacers and safety bracket,
+                            4 x wall dowels 8 x 60 mm, 4 x screw 5.5 x 60 mm,
+                            8 x screw 3.5 x 15 mm, 1 x assembly manual
+                            1 bag of fittings per unit is required.
+                            When planned at end of run or as a free-standing solution,
+                            end uprights in 633 mm depth are required!
+
+                            Surcharge for full-height back panel                                    MP-SPUR                    9292         14
+                            for sink base units with 561 mm side depth
+
+
+
+
+Typen - EN                                                                                                                                 M 2.33
